@@ -1,0 +1,12 @@
+Unit I #79 — Convert Decimal to Binary
+
+Problem: Convert a decimal number to binary by repeated division by 2.
+
+Verified run output (JDK 21, ran-clean):
+45 in binary = 101101
+Check with Integer.toBinaryString: 101101
+
+
+Book's expected output:
+45 in binary = 101101
+Check with Integer.toBinaryString: 101101

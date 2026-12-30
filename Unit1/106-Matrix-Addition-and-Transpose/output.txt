@@ -1,0 +1,12 @@
+Unit I #106 — Matrix Addition and Transpose
+
+Problem: Add two 2 x 3 matrices and find the transpose of the result. Concepts: 2D arrays, Arrays.deepToString
+
+Verified run output (JDK 21, ran-clean):
+A + B = [[11, 22, 33], [44, 55, 66]]
+Transpose = [[11, 44], [22, 55], [33, 66]]
+
+
+Book's expected output:
+A + B = [[11, 22, 33], [44, 55, 66]]
+Transpose = [[11, 44], [22, 55], [33, 66]]

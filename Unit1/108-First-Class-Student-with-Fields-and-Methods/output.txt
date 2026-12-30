@@ -1,0 +1,14 @@
+Unit I #108 — First Class: Student with Fields and Methods
+
+Problem: Define a Student class with data (fields) and behaviour (methods), create three objects and display them. Concepts: class, object, new, fields, methods
+
+Verified run output (JDK 21, ran-clean):
+101 | Asha | 88.5 | A
+102 | Ravi | 64.0 | B
+0 | null | 0.0 | C
+
+
+Book's expected output:
+101 | Asha | 88.5 | A
+102 | Ravi | 64.0 | B
+0 | null | 0.0 | C

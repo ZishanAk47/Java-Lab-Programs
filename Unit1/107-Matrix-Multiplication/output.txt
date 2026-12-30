@@ -1,0 +1,12 @@
+Unit I #107 — Matrix Multiplication
+
+Problem: Multiply a 2 x 3 matrix by a 3 x 2 matrix. Concepts: 2D arrays, triple nested loop
+
+Verified run output (JDK 21, ran-clean):
+[58, 64]
+[139, 154]
+
+
+Book's expected output:
+[58, 64]
+[139, 154]

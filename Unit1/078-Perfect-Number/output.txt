@@ -1,0 +1,10 @@
+Unit I #78 — Perfect Number
+
+Problem: A perfect number equals the sum of its proper factors (e.g. 28 = 1 + 2 + 4 + 7 + 14).
+
+Verified run output (JDK 21, ran-clean):
+28 is a Perfect number
+
+
+Book's expected output:
+28 is a Perfect number

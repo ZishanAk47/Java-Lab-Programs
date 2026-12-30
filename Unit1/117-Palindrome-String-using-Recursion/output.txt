@@ -1,0 +1,10 @@
+Unit I #117 — Palindrome String using Recursion
+
+Problem: Check whether a string is a palindrome using recursion.
+
+Verified run output (JDK 21, ran-clean):
+madam is a Palindrome
+
+
+Book's expected output:
+madam is a Palindrome

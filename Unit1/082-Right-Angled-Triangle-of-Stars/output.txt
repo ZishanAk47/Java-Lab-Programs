@@ -1,0 +1,18 @@
+Unit I #82 — Right-Angled Triangle of Stars
+
+Problem: Print a right-angled triangle of N rows of stars.
+
+Verified run output (JDK 21, ran-clean):
+* 
+* * 
+* * * 
+* * * * 
+* * * * *
+
+
+Book's expected output:
+*
+* *
+* * *
+* * * *
+* * * * *

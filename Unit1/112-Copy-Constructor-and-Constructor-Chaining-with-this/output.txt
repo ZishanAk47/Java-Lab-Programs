@@ -1,0 +1,12 @@
+Unit I #112 — Copy Constructor and Constructor Chaining with this()
+
+Problem: Create an object from another object (copy constructor) and call one constructor from another with this(). Concepts: copy constructor, this(), toString
+
+Verified run output (JDK 21, ran-clean):
+origin = (0, 0)
+p = (3, 4), q = (99, 4)
+
+
+Book's expected output:
+origin = (0, 0)
+p = (3, 4), q = (99, 4)

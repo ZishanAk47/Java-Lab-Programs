@@ -1,0 +1,26 @@
+Unit I #115 — Recursion: Factorial with a Call Trace
+
+Problem: Compute n! recursively and print each call and return so the stack of calls can be seen. Concepts: recursion, base case, call stack
+
+Verified run output (JDK 21, ran-clean):
+fact(4) called
+..fact(3) called
+....fact(2) called
+......fact(1) called
+......fact(1) returns 1
+....fact(2) returns 2
+..fact(3) returns 6
+fact(4) returns 24
+4! = 24
+
+
+Book's expected output:
+fact(4) called
+..fact(3) called
+....fact(2) called
+......fact(1) called
+......fact(1) returns 1
+....fact(2) returns 2
+..fact(3) returns 6
+fact(4) returns 24
+4! = 24

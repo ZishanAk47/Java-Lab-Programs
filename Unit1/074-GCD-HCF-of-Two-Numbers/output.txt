@@ -1,0 +1,10 @@
+Unit I #74 — GCD (HCF) of Two Numbers
+
+Problem: Find the greatest common divisor using Euclid's algorithm.
+
+Verified run output (JDK 21, ran-clean):
+GCD(84, 36) = 12
+
+
+Book's expected output:
+GCD(84, 36) = 12

@@ -1,0 +1,10 @@
+Unit I #103 — Bubble Sort
+
+Problem: Sort an array by repeatedly swapping neighbours that are in the wrong order.
+
+Verified run output (JDK 21, ran-clean):
+Sorted: [11, 12, 22, 25, 34, 64, 90]
+
+
+Book's expected output:
+Sorted: [11, 12, 22, 25, 34, 64, 90]

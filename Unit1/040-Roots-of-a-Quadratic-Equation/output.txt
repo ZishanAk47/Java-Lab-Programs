@@ -1,0 +1,10 @@
+Unit I #40 — Roots of a Quadratic Equation
+
+Problem: Find the roots of ax^2 + bx + c = 0 using the discriminant d = b^2 - 4ac.
+
+Verified run output (JDK 21, ran-clean):
+Two real roots: 3.0 and 2.0
+
+
+Book's expected output:
+Two real roots: 3.0 and 2.0

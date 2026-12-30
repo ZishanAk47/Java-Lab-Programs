@@ -1,0 +1,10 @@
+Unit I #65 — Sum of the Digits of a Number
+
+Problem: Add all digits of a number (e.g. 1234 -> 10).
+
+Verified run output (JDK 21, ran-clean):
+Sum of digits of 98765 = 35
+
+
+Book's expected output:
+Sum of digits of 98765 = 35

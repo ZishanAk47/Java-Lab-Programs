@@ -1,0 +1,10 @@
+Unit I #116 — Product of Digits using Recursion
+
+Problem: Find the product of the digits of a number using a recursive method (e.g. 234 -> 24).
+
+Verified run output (JDK 21, ran-clean):
+Product of digits of 234 = 24
+
+
+Book's expected output:
+Product of digits of 234 = 24

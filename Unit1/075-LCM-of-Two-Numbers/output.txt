@@ -1,0 +1,10 @@
+Unit I #75 — LCM of Two Numbers
+
+Problem: Find the least common multiple using LCM = a x b / GCD.
+
+Verified run output (JDK 21, ran-clean):
+LCM(12, 18) = 36
+
+
+Book's expected output:
+LCM(12, 18) = 36

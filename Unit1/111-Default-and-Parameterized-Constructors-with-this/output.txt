@@ -1,0 +1,16 @@
+Unit I #111 — Default and Parameterized Constructors with this
+
+Problem: Show the default (no-argument) constructor, a parameterized constructor and the use of this to separate fields from parameters. Concepts: constructors, this
+
+Verified run output (JDK 21, ran-clean):
+No-argument constructor called
+Parameterized constructor called
+Unknown costs Rs 0.0
+Pen costs Rs 25.5
+
+
+Book's expected output:
+No-argument constructor called
+Parameterized constructor called
+Unknown costs Rs 0.0
+Pen costs Rs 25.5

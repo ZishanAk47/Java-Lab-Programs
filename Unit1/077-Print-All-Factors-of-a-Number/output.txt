@@ -1,0 +1,10 @@
+Unit I #77 — Print All Factors of a Number
+
+Problem: Print every number that divides N exactly.
+
+Verified run output (JDK 21, ran-clean):
+Factors of 36: 1 2 3 4 6 9 12 18 36
+
+
+Book's expected output:
+Factors of 36: 1 2 3 4 6 9 12 18 36

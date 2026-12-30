@@ -1,0 +1,10 @@
+Unit I #104 — Selection Sort
+
+Problem: Sort by selecting the smallest remaining element and placing it next.
+
+Verified run output (JDK 21, ran-clean):
+Sorted: [10, 13, 14, 29, 37]
+
+
+Book's expected output:
+Sorted: [10, 13, 14, 29, 37]

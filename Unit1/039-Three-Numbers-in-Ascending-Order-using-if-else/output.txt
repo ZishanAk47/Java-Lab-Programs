@@ -1,0 +1,10 @@
+Unit I #39 — Three Numbers in Ascending Order using if-else
+
+Problem: Print three numbers in ascending order using only if-else (no arrays or sort).
+
+Verified run output (JDK 21, ran-clean):
+Ascending: 7 19 42
+
+
+Book's expected output:
+Ascending: 7 19 42

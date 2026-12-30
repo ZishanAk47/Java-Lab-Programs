@@ -1,0 +1,16 @@
+Unit I #87 — Hollow Rectangle
+
+Problem: Print a rectangle of stars that is hollow inside.
+
+Verified run output (JDK 21, ran-clean):
+*******
+*     *
+*     *
+*******
+
+
+Book's expected output:
+*******
+*     *
+*     *
+*******

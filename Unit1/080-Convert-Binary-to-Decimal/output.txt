@@ -1,0 +1,10 @@
+Unit I #80 — Convert Binary to Decimal
+
+Problem: Convert a binary number (given as digits of 0 and 1) to decimal.
+
+Verified run output (JDK 21, ran-clean):
+101101 in decimal = 45
+
+
+Book's expected output:
+101101 in decimal = 45

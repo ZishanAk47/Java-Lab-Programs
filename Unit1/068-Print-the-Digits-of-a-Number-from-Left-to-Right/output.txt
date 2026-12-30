@@ -1,0 +1,10 @@
+Unit I #68 — Print the Digits of a Number from Left to Right
+
+Problem: Print each digit of a number from the first digit to the last (e.g. 4096 -> 4 0 9 6).
+
+Verified run output (JDK 21, ran-clean):
+4 0 9 6
+
+
+Book's expected output:
+4 0 9 6

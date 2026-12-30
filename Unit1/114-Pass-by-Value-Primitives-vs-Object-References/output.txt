@@ -1,0 +1,14 @@
+Unit I #114 — Pass by Value: Primitives vs Object References
+
+Problem: Show that a method cannot change the caller's primitive variable, but can change the object a reference points to. Concepts: pass by value, references
+
+Verified run output (JDK 21, ran-clean):
+primitive after tryChange: 5
+object after change: 100
+object after reassign: 100
+
+
+Book's expected output:
+primitive after tryChange: 5
+object after change: 100
+object after reassign: 100

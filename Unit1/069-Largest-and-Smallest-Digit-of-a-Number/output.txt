@@ -1,0 +1,10 @@
+Unit I #69 — Largest and Smallest Digit of a Number
+
+Problem: Find the largest and the smallest digit of a number.
+
+Verified run output (JDK 21, ran-clean):
+Largest digit = 9, Smallest digit = 1
+
+
+Book's expected output:
+Largest digit = 9, Smallest digit = 1

@@ -1,0 +1,18 @@
+Unit I #83 — Inverted Right-Angled Triangle
+
+Problem: Print N stars in the first row, N-1 in the next, down to 1.
+
+Verified run output (JDK 21, ran-clean):
+* * * * * 
+* * * * 
+* * * 
+* * 
+*
+
+
+Book's expected output:
+* * * * *
+* * * *
+* * *
+* *
+*

@@ -1,0 +1,10 @@
+Unit I #105 — Insertion Sort
+
+Problem: Sort by inserting each element into its place in the sorted left part.
+
+Verified run output (JDK 21, ran-clean):
+Sorted: [5, 6, 11, 12, 13]
+
+
+Book's expected output:
+Sorted: [5, 6, 11, 12, 13]

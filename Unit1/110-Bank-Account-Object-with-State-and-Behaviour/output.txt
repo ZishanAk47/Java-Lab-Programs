@@ -1,0 +1,18 @@
+Unit I #110 — Bank Account Object with State and Behaviour
+
+Problem: Model a bank account whose methods change its own balance and reject invalid operations. Concepts: object state, methods, validation
+
+Verified run output (JDK 21, ran-clean):
+Deposited 5000.0, balance = 5000.0
+Withdrew 1200.0, balance = 3800.0
+Insufficient balance for 10000.0
+Invalid deposit
+Meena final balance = 3800.0
+
+
+Book's expected output:
+Deposited 5000.0, balance = 5000.0
+Withdrew 1200.0, balance = 3800.0
+Insufficient balance for 10000.0
+Invalid deposit
+Meena final balance = 3800.0

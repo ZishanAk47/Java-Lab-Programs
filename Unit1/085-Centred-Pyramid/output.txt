@@ -1,0 +1,18 @@
+Unit I #85 — Centred Pyramid
+
+Problem: Print a centred pyramid of stars.
+
+Verified run output (JDK 21, ran-clean):
+    *
+   ***
+  *****
+ *******
+*********
+
+
+Book's expected output:
+    *
+   ***
+  *****
+ *******
+*********

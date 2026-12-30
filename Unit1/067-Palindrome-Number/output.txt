@@ -1,0 +1,10 @@
+Unit I #67 — Palindrome Number
+
+Problem: A number is a palindrome if it reads the same backwards (e.g. 12321).
+
+Verified run output (JDK 21, ran-clean):
+12321 is a Palindrome
+
+
+Book's expected output:
+12321 is a Palindrome

@@ -1,0 +1,18 @@
+Unit I #113 — Methods: Parameters, Return Values and void
+
+Problem: Write methods that take parameters and return values, and a void method, then call them from main. Concepts: method definition, parameters, return
+
+Verified run output (JDK 21, ran-clean):
+====================
+square(7) = 49
+average(70, 85, 90) = 81.67
+isEven(10) = true
+--------------------
+
+
+Book's expected output:
+====================
+square(7) = 49
+average(70, 85, 90) = 81.67
+isEven(10) = true
+--------------------

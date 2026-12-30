@@ -1,0 +1,16 @@
+Unit I #109 — Reference Variables, null and Object Identity
+
+Problem: Show that two reference variables can point to the same object, that == compares references, and what null means. Concepts: references, ==, null
+
+Verified run output (JDK 21, ran-clean):
+b1.length = 25 (changed through b2)
+b1 == b2 ? true
+b1 == b3 ? false (different objects, same value)
+b4 is null; b4.length would throw NullPointerException
+
+
+Book's expected output:
+b1.length = 25 (changed through b2)
+b1 == b2 ? true
+b1 == b3 ? false (different objects, same value)
+b4 is null; b4.length would throw NullPointerException

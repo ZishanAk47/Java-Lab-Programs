@@ -1,0 +1,10 @@
+Unit I #101 — Linear Search
+
+Problem: Search for a key by checking each element in turn.
+
+Verified run output (JDK 21, ran-clean):
+99 found at index 3
+
+
+Book's expected output:
+99 found at index 3

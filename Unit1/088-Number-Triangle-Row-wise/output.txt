@@ -1,0 +1,18 @@
+Unit I #88 — Number Triangle (Row-wise)
+
+Problem: Print a triangle where row i contains the numbers 1 to i.
+
+Verified run output (JDK 21, ran-clean):
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+1 2 3 4 5
+
+
+Book's expected output:
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5

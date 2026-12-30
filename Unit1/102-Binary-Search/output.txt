@@ -1,0 +1,10 @@
+Unit I #102 — Binary Search
+
+Problem: Search a sorted array by repeatedly halving the search range.
+
+Verified run output (JDK 21, ran-clean):
+48 found at index 5
+
+
+Book's expected output:
+48 found at index 5

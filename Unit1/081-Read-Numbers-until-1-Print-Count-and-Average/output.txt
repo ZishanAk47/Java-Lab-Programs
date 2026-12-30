@@ -1,0 +1,10 @@
+Unit I #81 — Read Numbers until -1; Print Count and Average
+
+Problem: Read numbers until the sentinel -1 appears, then print how many were read and their average.
+
+Verified run output (JDK 21, ran-clean):
+Count = 4, Sum = 70, Average = 17.50
+
+
+Book's expected output:
+Count = 4, Sum = 70, Average = 17.50

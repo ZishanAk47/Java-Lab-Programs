@@ -1,0 +1,22 @@
+Unit I #86 — Diamond Shape
+
+Problem: Print a diamond: a pyramid followed by an inverted pyramid.
+
+Verified run output (JDK 21, ran-clean):
+   *
+  ***
+ *****
+*******
+ *****
+  ***
+   *
+
+
+Book's expected output:
+   *
+  ***
+ *****
+*******
+ *****
+  ***
+   *

@@ -1,0 +1,10 @@
+Unit I #42 — Three-Digit Armstrong Number
+
+Problem: A 3-digit number is Armstrong if the sum of the cubes of its digits equals the number (e.g. 153 = 1 + 125 + 27).
+
+Verified run output (JDK 21, ran-clean):
+153 is an Armstrong number
+
+
+Book's expected output:
+153 is an Armstrong number

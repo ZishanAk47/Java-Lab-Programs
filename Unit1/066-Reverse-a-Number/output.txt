@@ -1,0 +1,10 @@
+Unit I #66 — Reverse a Number
+
+Problem: Reverse the digits of a number (e.g. 1234 -> 4321).
+
+Verified run output (JDK 21, ran-clean):
+Reverse of 12345 = 54321
+
+
+Book's expected output:
+Reverse of 12345 = 54321

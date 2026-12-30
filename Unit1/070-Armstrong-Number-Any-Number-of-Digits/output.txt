@@ -1,0 +1,10 @@
+Unit I #70 — Armstrong Number (Any Number of Digits)
+
+Problem: A number with k digits is Armstrong if the sum of each digit raised to k equals the number (e.g. 9474 = 9^4 + 4^4 + 7^4 + 4^4).
+
+Verified run output (JDK 21, ran-clean):
+9474 is Armstrong
+
+
+Book's expected output:
+9474 is Armstrong

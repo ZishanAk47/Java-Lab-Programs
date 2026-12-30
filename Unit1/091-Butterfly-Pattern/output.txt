@@ -1,0 +1,24 @@
+Unit I #91 — Butterfly Pattern
+
+Problem: Print a butterfly: two triangles facing each other, mirrored top and bottom.
+
+Verified run output (JDK 21, ran-clean):
+*      *
+**    **
+***  ***
+********
+********
+***  ***
+**    **
+*      *
+
+
+Book's expected output:
+*      *
+**    **
+*** ***
+********
+********
+*** ***
+**    **
+*      *

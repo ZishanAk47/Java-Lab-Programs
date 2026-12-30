@@ -1,0 +1,18 @@
+Unit I #84 — Right-Aligned Triangle
+
+Problem: Print a triangle whose stars line up on the right side.
+
+Verified run output (JDK 21, ran-clean):
+    *
+   **
+  ***
+ ****
+*****
+
+
+Book's expected output:
+    *
+   **
+  ***
+ ****
+*****

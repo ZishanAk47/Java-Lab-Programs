@@ -1,0 +1,10 @@
+Unit I #72 — Check Whether a Number is Prime
+
+Problem: A prime number has exactly two factors: 1 and itself.
+
+Verified run output (JDK 21, ran-clean):
+29 is Prime
+
+
+Book's expected output:
+29 is Prime

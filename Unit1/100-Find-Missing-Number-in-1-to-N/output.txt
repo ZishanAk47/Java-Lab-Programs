@@ -1,0 +1,10 @@
+Unit I #100 — Find Missing Number in 1 to N
+
+Problem: An array holds N-1 distinct numbers from 1 to N. Find the missing number.
+
+Verified run output (JDK 21, ran-clean):
+Missing number = 5
+
+
+Book's expected output:
+Missing number = 5

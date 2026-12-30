@@ -1,0 +1,10 @@
+Unit I #76 — Fibonacci Series up to N Terms
+
+Problem: Print the first N terms: 0, 1, 1, 2, 3, 5, 8, ...
+
+Verified run output (JDK 21, ran-clean):
+0 1 1 2 3 5 8 13 21 34
+
+
+Book's expected output:
+0 1 1 2 3 5 8 13 21 34
