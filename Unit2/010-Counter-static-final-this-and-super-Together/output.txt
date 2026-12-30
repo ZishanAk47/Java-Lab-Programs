@@ -1,0 +1,18 @@
+Unit II #10 — Counter: static, final, this and super Together
+
+Problem: Create a Counter with a static count, a final constant, a final method and a final class; also show this and super.
+
+Verified run output (JDK 21, ran-clean):
+Counter id 1 of 3 (MAX 3)
+Counter id 3 of 3 (MAX 3)
+Counter.count (through the class) = 3
+BaseCounter.info()
+Counter.info() for id 2
+
+
+Book's expected output:
+Counter id 1 of 3 (MAX 3)
+Counter id 3 of 3 (MAX 3)
+Counter.count (through the class) = 3
+BaseCounter.info()
+Counter.info() for id 2

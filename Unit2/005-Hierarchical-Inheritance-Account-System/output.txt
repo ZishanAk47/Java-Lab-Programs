@@ -1,0 +1,20 @@
+Unit II #5 — Hierarchical Inheritance: Account System
+
+Problem: Implement hierarchical inheritance: SavingsAccount and CurrentAccount both extend Account.
+
+Verified run output (JDK 21, ran-clean):
+SB-01: deposited 2000.0
+SB-01: interest added 480.0
+SB-01: balance = 12480.0
+CA-07: withdrew 7000.0
+CA-07: withdrawal of 5000.0 refused
+CA-07: balance = -4000.0
+
+
+Book's expected output:
+SB-01: deposited 2000.0
+SB-01: interest added 480.0
+SB-01: balance = 12480.0
+CA-07: withdrew 7000.0
+CA-07: withdrawal of 5000.0 refused
+CA-07: balance = -4000.0

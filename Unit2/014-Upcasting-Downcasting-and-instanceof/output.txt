@@ -1,0 +1,18 @@
+Unit II #14 — Upcasting, Downcasting and instanceof
+
+Problem: Show upcasting (automatic), downcasting (explicit cast) and how instanceof prevents ClassCastException. Concepts: upcasting, downcasting, instanceof, ClassCastException
+
+Verified run output (JDK 21, ran-clean):
+Woof
+Dog fetches the ball
+Meow
+Not a Dog, so no fetch()
+ClassCastException: a Cat cannot be cast to Dog
+
+
+Book's expected output:
+Woof
+Dog fetches the ball
+Meow
+Not a Dog, so no fetch()
+ClassCastException: a Cat cannot be cast to Dog

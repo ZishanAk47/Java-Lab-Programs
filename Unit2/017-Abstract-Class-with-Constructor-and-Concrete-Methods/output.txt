@@ -1,0 +1,24 @@
+Unit II #17 — Abstract Class with Constructor and Concrete Methods
+
+Problem: Show that an abstract class can have fields, a constructor and complete methods, and can define a fixed algorithm that calls abstract steps. Concepts: abstract class, constructor, concrete method, template method
+
+Verified run output (JDK 21, ran-clean):
+Exam constructor for Java Theory
+Exam constructor for Java Lab
+Conducting Java Theory exam
+- Answer 5 of 8 questions
+Marks: 68
+Conducting Java Lab exam
+- Write and run 2 programs
+Marks: 45
+
+
+Book's expected output:
+Exam constructor for Java Theory
+Exam constructor for Java Lab
+Conducting Java Theory exam
+- Answer 5 of 8 questions
+Marks: 68
+Conducting Java Lab exam
+- Write and run 2 programs
+Marks: 45

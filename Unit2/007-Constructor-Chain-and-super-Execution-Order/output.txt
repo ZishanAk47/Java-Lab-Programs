@@ -1,0 +1,24 @@
+Unit II #7 — Constructor Chain and super: Execution Order
+
+Problem: Build a three-level class chain; use super to call parent constructors and overridden methods, and print the execution order.
+
+Verified run output (JDK 21, ran-clean):
+Creating C:
+1. A() constructor
+2. B() constructor
+3. C(String) constructor: hello
+Calling obj.greet():
+-> A.greet()
+-> B.greet()
+-> C.greet()
+
+
+Book's expected output:
+Creating C:
+1. A() constructor
+2. B() constructor
+3. C(String) constructor: hello
+Calling obj.greet():
+-> A.greet()
+-> B.greet()
+-> C.greet()

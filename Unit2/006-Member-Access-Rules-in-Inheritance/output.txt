@@ -1,0 +1,16 @@
+Unit II #6 — Member Access Rules in Inheritance
+
+Problem: Show which superclass members a subclass can use: public, protected and default are inherited; private is not directly accessible. Concepts: member access rules, private/protected/default/public
+
+Verified run output (JDK 21, ran-clean):
+public a = 10
+protected b = 20
+default c = 30
+private d via getD() = 40
+
+
+Book's expected output:
+public a = 10
+protected b = 20
+default c = 30
+private d via getD() = 40

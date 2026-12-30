@@ -1,0 +1,18 @@
+Unit II #18 — One Class, Two Interfaces: Multiple Inheritance of Type
+
+Problem: Create a class that implements two interfaces and use it through each interface type.
+
+Verified run output (JDK 21, ran-clean):
+SmartPhone: photo taken
+SmartPhone: playing Vande Mataram
+SmartPhone: calling 98480 12345
+phone instanceof Camera? true
+phone instanceof MusicPlayer? true
+
+
+Book's expected output:
+SmartPhone: photo taken
+SmartPhone: playing Vande Mataram
+SmartPhone: calling 98480 12345
+phone instanceof Camera? true
+phone instanceof MusicPlayer? true

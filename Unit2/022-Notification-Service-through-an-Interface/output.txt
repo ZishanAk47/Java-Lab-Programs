@@ -1,0 +1,14 @@
+Unit II #22 — Notification Service through an Interface
+
+Problem: Implement a notification service with an interface and three implementations; call them through a common interface reference.
+
+Verified run output (JDK 21, ran-clean):
+[EMAIL to Asha] Your semester fee is due on 15th.
+[SMS to Asha] Your semester fee is...
+[WHATSAPP to Asha] Your semester fee is due on 15th. :)
+
+
+Book's expected output:
+[EMAIL to Asha] Your semester fee is due on 15th.
+[SMS to Asha] Your semester fee is...
+[WHATSAPP to Asha] Your semester fee is due on 15th. :)

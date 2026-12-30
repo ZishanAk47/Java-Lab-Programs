@@ -1,0 +1,18 @@
+Unit II #19 — Interface Hierarchy: A Child Interface Extends a Parent
+
+Problem: Create an interface hierarchy and implement the child interface; show that the inherited methods must be implemented too.
+
+Verified run output (JDK 21, ran-clean):
+Sedan engine started
+Sunroof opened
+Sedan stopped
+Sedan engine started
+Sedan is a Vehicle? true
+
+
+Book's expected output:
+Sedan engine started
+Sunroof opened
+Sedan stopped
+Sedan engine started
+Sedan is a Vehicle? true

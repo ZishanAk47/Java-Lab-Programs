@@ -1,0 +1,18 @@
+Unit II #13 — Runtime Polymorphism: calculateSalary() in Several Subclasses
+
+Problem: Override calculateSalary() in several employee subclasses and call it through superclass references.
+
+Verified run output (JDK 21, ran-clean):
+Manager -> 75000.0
+Developer -> 59000.0
+Intern -> 15000.0
+Employee -> 30000.0
+Total salary bill = 179000.0
+
+
+Book's expected output:
+Manager -> 75000.0
+Developer -> 59000.0
+Intern -> 15000.0
+Employee -> 30000.0
+Total salary bill = 179000.0

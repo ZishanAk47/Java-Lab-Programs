@@ -1,0 +1,20 @@
+Unit II #21 — Shape Abstract Class with Drawable and Printable Interfaces
+
+Problem: Build an abstract Shape class and two interfaces, Drawable and Printable; implement them in concrete classes.
+
+Verified run output (JDK 21, ran-clean):
+Circle has area 12.57
+Drawing a circle of radius 2.0
+Printing circle details
+Square has area 9.00
+Drawing a square of side 3.0
+Printing square details
+
+
+Book's expected output:
+Circle has area 12.57
+Drawing a circle of radius 2.0
+Printing circle details
+Square has area 9.00
+Drawing a square of side 3.0
+Printing square details

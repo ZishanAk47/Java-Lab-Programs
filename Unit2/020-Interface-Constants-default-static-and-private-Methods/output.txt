@@ -1,0 +1,14 @@
+Unit II #20 — Interface Constants, default, static and private Methods
+
+Problem: Show all kinds of interface members: constants, abstract, default, static and (Java 9+) private methods. Concepts: interface constants, default, static and private methods
+
+Verified run output (JDK 21, ran-clean):
+Ticket: 250.0 -> 295.0 INR
+Book: 499.0 -> 499.0 INR
+GST constant = 18.0
+
+
+Book's expected output:
+Ticket: 250.0 -> 295.0 INR
+Book: 499.0 -> 499.0 INR
+GST constant = 18.0

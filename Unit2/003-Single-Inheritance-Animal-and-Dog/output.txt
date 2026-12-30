@@ -1,0 +1,16 @@
+Unit II #3 — Single Inheritance: Animal and Dog
+
+Problem: Show single inheritance: a Dog class reuses the fields and methods of an Animal class and adds its own. Concepts: extends, IS-A relationship, inherited members
+
+Verified run output (JDK 21, ran-clean):
+Tommy is eating
+Tommy says Woof
+Generic animal is eating
+d instanceof Animal: true
+
+
+Book's expected output:
+Tommy is eating
+Tommy says Woof
+Generic animal is eating
+d instanceof Animal: true

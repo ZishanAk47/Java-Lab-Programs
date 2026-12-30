@@ -1,0 +1,16 @@
+Unit II #15 — Employee in HashSet and HashMap: equals() and hashCode()
+
+Problem: Store Employee objects in HashSet and HashMap; detect duplicates and look up by logical identity (same id).
+
+Verified run output (JDK 21, ran-clean):
+Duplicate added? false
+Set size = 2 -> [1:Asha, 2:Ravi]
+Lookup id 2 -> ECE
+Contains id 3? false
+
+
+Book's expected output:
+Duplicate added? false
+Set size = 2 -> [1:Asha, 2:Ravi]
+Lookup id 2 -> ECE
+Contains id 3? false

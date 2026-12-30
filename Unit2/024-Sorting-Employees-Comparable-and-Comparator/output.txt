@@ -1,0 +1,14 @@
+Unit II #24 — Sorting Employees: Comparable and Comparator
+
+Problem: Sort employees by id (natural ordering), by name and by salary (custom orderings).
+
+Verified run output (JDK 21, ran-clean):
+By id (Comparable): [101-Zaid-55000, 102-Anil-91000, 103-Meera-72000]
+By name (Comparator): [102-Anil-91000, 103-Meera-72000, 101-Zaid-55000]
+By salary, highest first: [102-Anil-91000, 103-Meera-72000, 101-Zaid-55000]
+
+
+Book's expected output:
+By id (Comparable): [101-Zaid-55000, 102-Anil-91000, 103-Meera-72000]
+By name (Comparator): [102-Anil-91000, 103-Meera-72000, 101-Zaid-55000]
+By salary, highest first: [102-Anil-91000, 103-Meera-72000, 101-Zaid-55000]

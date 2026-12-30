@@ -1,0 +1,24 @@
+Unit II #4 — Person, Employee, Manager: Multilevel Inheritance with super()
+
+Problem: Create Person -> Employee -> Manager classes; show inherited members and constructor chaining using super().
+
+Verified run output (JDK 21, ran-clean):
+Person constructor
+Employee constructor
+Manager constructor
+--- Manager details ---
+Name: Kiran, Age: 40
+Salary: 95000.0
+Team size: 8
+Inherited field read directly: m.name = Kiran
+
+
+Book's expected output:
+Person constructor
+Employee constructor
+Manager constructor
+--- Manager details ---
+Name: Kiran, Age: 40
+Salary: 95000.0
+Team size: 8
+Inherited field read directly: m.name = Kiran

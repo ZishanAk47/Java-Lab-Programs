@@ -1,0 +1,32 @@
+Unit II #2 — Product Class: Constructor Overloading and this()
+
+Problem: Create a Product class with overloaded constructors and use this() to chain them.
+
+Verified run output (JDK 21, ran-clean):
+new Product():
+Product(String, double, int) finished
+Product(String) finished
+Product() finished
+-> Unnamed, price 0.0, qty 0
+new Product("Pen"):
+Product(String, double, int) finished
+Product(String) finished
+-> Pen, price 0.0, qty 0
+new Product("Laptop", 55000, 2):
+Product(String, double, int) finished
+-> Laptop, price 55000.0, qty 2
+
+
+Book's expected output:
+new Product():
+Product(String, double, int) finished
+Product(String) finished
+Product() finished
+-> Unnamed, price 0.0, qty 0
+new Product("Pen"):
+Product(String, double, int) finished
+Product(String) finished
+-> Pen, price 0.0, qty 0
+new Product("Laptop", 55000, 2):
+Product(String, double, int) finished
+-> Laptop, price 55000.0, qty 2

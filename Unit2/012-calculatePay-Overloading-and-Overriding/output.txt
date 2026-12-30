@@ -1,0 +1,20 @@
+Unit II #12 — calculatePay(): Overloading and Overriding
+
+Problem: Overload calculatePay() in a class and override it in derived employee types; call it through superclass references.
+
+Verified run output (JDK 21, ran-clean):
+Trainee Anu -> pay 20000.0
+with bonus 2000 -> 22000.0
+Permanent Ravi -> pay 70000.0
+with bonus 2000 -> 72000.0
+Contract Sam -> pay 60000.0
+with bonus 2000 -> 62000.0
+
+
+Book's expected output:
+Trainee Anu -> pay 20000.0
+with bonus 2000 -> 22000.0
+Permanent Ravi -> pay 70000.0
+with bonus 2000 -> 72000.0
+Contract Sam -> pay 60000.0
+with bonus 2000 -> 62000.0

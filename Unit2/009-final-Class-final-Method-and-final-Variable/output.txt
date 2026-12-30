@@ -1,0 +1,16 @@
+Unit II #9 — final Class, final Method and final Variable
+
+Problem: Create a final variable, a final method and a final class; separate valid uses from invalid ones (shown as compile errors).
+
+Verified run output (JDK 21, ran-clean):
+Minimum balance is 1000.0
+IFSC = LIET0001
+square(9) = 81
+LIMIT = 5
+
+
+Book's expected output:
+Minimum balance is 1000.0
+IFSC = LIET0001
+square(9) = 81
+LIMIT = 5

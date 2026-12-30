@@ -1,0 +1,14 @@
+Unit II #27 — Package college.records: Create, Import and Access
+
+Problem: Create the package college.records with a public class; import it from another package and show which members are accessible.
+
+Verified run output (JDK 21, ran-clean):
+College: LIET
+Roll 501, Fathima, CSE, marks 86
+Accessed through a public method: grade = A
+
+
+Book's expected output:
+College: LIET
+Roll 501, Fathima, CSE, marks 86
+Accessed through a public method: grade = A

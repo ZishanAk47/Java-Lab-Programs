@@ -1,0 +1,16 @@
+Unit II #1 — Student Objects: Accept and Display Details
+
+Problem: Model a Student class and create at least three Student objects; store and display their details.
+
+Verified run output (JDK 21, ran-clean):
+Roll: 101, Name: Asha, CGPA: 8.7
+Roll: 102, Name: Ravi, CGPA: 7.9
+Roll: 103, Name: Meera, CGPA: 9.1
+Average CGPA of 3 students = 8.57
+
+
+Book's expected output:
+Roll: 101, Name: Asha, CGPA: 8.7
+Roll: 102, Name: Ravi, CGPA: 7.9
+Roll: 103, Name: Meera, CGPA: 9.1
+Average CGPA of 3 students = 8.57

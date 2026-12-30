@@ -1,0 +1,16 @@
+Unit II #16 — Abstract Shape with Circle, Rectangle and Triangle
+
+Problem: Implement an abstract Shape class with abstract area(); write Circle, Rectangle and Triangle subclasses.
+
+Verified run output (JDK 21, ran-clean):
+Circle(r=3.0)          area = 28.27
+Rectangle(4.0x5.0)     area = 20.00
+Triangle(b=6.0, h=8.0) area = 24.00
+Largest: Circle(r=3.0)
+
+
+Book's expected output:
+Circle(r=3.0)          area = 28.27
+Rectangle(4.0x5.0)     area = 20.00
+Triangle(b=6.0, h=8.0) area = 24.00
+Largest: Circle(r=3.0)

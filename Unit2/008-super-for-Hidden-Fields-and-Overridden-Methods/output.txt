@@ -1,0 +1,14 @@
+Unit II #8 — super for Hidden Fields and Overridden Methods
+
+Problem: Use super.field and super.method() when the child has a field and a method with the same name as the parent. Concepts: super keyword, field hiding, super.method()
+
+Verified run output (JDK 21, ran-clean):
+Child.show(): marks = 90
+this.marks = 90, super.marks = 50
+Parent.show(): marks = 50
+
+
+Book's expected output:
+Child.show(): marks = 90
+this.marks = 90, super.marks = 50
+Parent.show(): marks = 50

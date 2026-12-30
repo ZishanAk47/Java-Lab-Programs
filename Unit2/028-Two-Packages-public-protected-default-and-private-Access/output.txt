@@ -1,0 +1,30 @@
+Unit II #28 — Two Packages: public, protected, default and private Access
+
+Problem: Create two packages and test access to public, protected, default and private members from the same package and from a different package.
+
+Verified run output (JDK 21, ran-clean):
+Same package (pack1.B):
+public = 1
+protected = 2
+default = 3
+private (via public getter) = 4
+Subclass in other package (pack2.C):
+public = 1
+protected (inherited) = 2
+Non-subclass in other package (pack2.D):
+public = 1
+only public members are visible here
+
+
+Book's expected output:
+Same package (pack1.B):
+public = 1
+protected = 2
+default = 3
+private (via public getter) = 4
+Subclass in other package (pack2.C):
+public = 1
+protected (inherited) = 2
+Non-subclass in other package (pack2.D):
+public = 1
+only public members are visible here

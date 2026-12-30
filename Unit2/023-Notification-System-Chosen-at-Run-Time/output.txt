@@ -1,0 +1,14 @@
+Unit II #23 — Notification System Chosen at Run Time
+
+Problem: Develop EmailNotification, SMSNotification and PushNotification classes and select one through a common interface reference.
+
+Verified run output (JDK 21, ran-clean):
+(EmailNotification) Email to ravi@college.edu: Exam timetable published
+(SMSNotification) SMS to meera: Exam timetable published
+(PushNotification) Push to john's phone: Exam timetable published
+
+
+Book's expected output:
+(EmailNotification) Email to ravi@college.edu: Exam timetable published
+(SMSNotification) SMS to meera: Exam timetable published
+(PushNotification) Push to john's phone: Exam timetable published

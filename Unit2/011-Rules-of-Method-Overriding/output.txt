@@ -1,0 +1,16 @@
+Unit II #11 — Rules of Method Overriding
+
+Problem: Demonstrate the rules: same signature, covariant return type, access cannot be weaker, static methods are hidden (not overridden). Concepts: overriding rules, @Override, covariant return, method hiding
+
+Verified run output (JDK 21, ran-clean):
+Derived.info()
+make() returned Derived
+static Base.kind()
+static Derived.kind()
+
+
+Book's expected output:
+Derived.info()
+make() returned Derived
+static Base.kind()
+static Derived.kind()

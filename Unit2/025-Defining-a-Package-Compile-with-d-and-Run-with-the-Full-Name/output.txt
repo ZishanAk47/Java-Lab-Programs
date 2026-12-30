@@ -1,0 +1,14 @@
+Unit II #25 — Defining a Package: Compile with -d and Run with the Full Name
+
+Problem: Put a class in a package of your own, compile it into the matching folder and run it with its fully qualified name. Concepts: package statement, javac -d, fully qualified class name
+
+Verified run output (JDK 21, ran-clean):
+Package: com.liet.demo
+Class name: com.liet.demo.Main
+Simple name: Main
+
+
+Book's expected output:
+Package: com.liet.demo
+Class name: com.liet.demo.Main
+Simple name: Main

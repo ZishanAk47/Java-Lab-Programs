@@ -1,0 +1,16 @@
+Unit II #26 — Using Built-in Packages: import, Fully Qualified Names, static import
+
+Problem: Use classes from java.util and java.time with import, call one class by its full name, and use static import for Math. Concepts: import, fully qualified name, static import, java.lang
+
+Verified run output (JDK 21, ran-clean):
+Subjects: [DBMS, Java]
+Date: 2026-01-26, day: MONDAY
+sqrt(144) = 12.0
+PI = 3.1416
+
+
+Book's expected output:
+Subjects: [DBMS, Java]
+Date: 2026-01-26, day: MONDAY
+sqrt(144) = 12.0
+PI = 3.1416
