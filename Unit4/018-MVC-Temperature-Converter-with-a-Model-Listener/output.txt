@@ -1,0 +1,21 @@
+Unit IV #18 — MVC Temperature Converter with a Model Listener
+
+Problem: Design a simple AWT application with a clean MVC separation: the view is notified by the model whenever the data changes.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+clicked "Convert"; 5) typed "100" in text field 1; 6) clicked "Convert"; 7) captured the window (converted).
+
+   [model changed] celsius = 37.0
+   Converted: 37.0 C = 98.6 F
+   Invalid input: hot
+   [model changed] celsius = 100.0
+   Converted: 100.0 C = 212.0 F
+
+
+
+
+                                           Window captured during the test run: converted

@@ -1,0 +1,18 @@
+Unit IV #2 — Scanner Methods and the nextLine() Pitfall
+
+Problem: Use the main Scanner methods (nextInt, nextDouble, next, nextLine, hasNextInt) and see why nextLine() after nextInt() returns an empty string. Concepts: Scanner, tokens, nextLine pitfall
+
+Verified run output (JDK 21, ran-clean):
+age = 21, nextLine() right after gave ""
+name = Asha Begum, cgpa = 8.75, branch = CSE
+next token is int? false
+skipped word: abc, then int: 42
+more input? false
+
+
+Book's expected output:
+age = 21, nextLine() right after gave ""
+name = Asha Begum, cgpa = 8.75, branch = CSE
+next token is int? false
+skipped word: abc, then int: 42
+more input? false

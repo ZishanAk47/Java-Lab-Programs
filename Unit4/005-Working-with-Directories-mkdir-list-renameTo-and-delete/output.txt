@@ -1,0 +1,24 @@
+Unit IV #5 — Working with Directories: mkdir, list, renameTo and delete
+
+Problem: Create a folder and files in it, list its contents, rename a file and delete files and the folder using java.io.File. Concepts: File, mkdirs, createNewFile, list, renameTo, delete
+
+Verified run output (JDK 21, ran-clean):
+mkdirs: true, is directory: true
+create a.txt: true
+create b.txt: true
+create c.txt: true
+create a.txt again: false
+lab_files contains [a.txt, b.txt, c.txt]
+lab_files contains [a.txt, b_renamed.txt, c.txt]
+folder deleted: true, exists now: false
+
+
+Book's expected output:
+mkdirs: true, is directory: true
+create a.txt: true
+create b.txt: true
+create c.txt: true
+create a.txt again: false
+lab_files contains [a.txt, b.txt, c.txt]
+lab_files contains [a.txt, b_renamed.txt, c.txt]
+folder deleted: true, exists now: false

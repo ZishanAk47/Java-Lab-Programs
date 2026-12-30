@@ -1,0 +1,14 @@
+Unit IV #7 — File Copy: Plain Byte Streams versus Buffered Streams
+
+Problem: Copy a file with FileInputStream/FileOutputStream one byte at a time, then with BufferedInputStream/BufferedOutputStream, and compare the approaches.
+
+Verified run output (JDK 21, ran-clean):
+Unbuffered: copied 100000 bytes with 100001 file reads
+Buffered: copied 100000 bytes with 14 file reads
+Both copies equal in size: true
+
+
+Book's expected output:
+Unbuffered: copied 100000 bytes with 100001 file reads
+Buffered: copied 100000 bytes with 14 file reads
+Both copies equal in size: true

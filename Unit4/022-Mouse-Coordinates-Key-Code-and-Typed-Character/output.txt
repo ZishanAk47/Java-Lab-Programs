@@ -1,0 +1,20 @@
+Unit IV #22 — Mouse Coordinates, Key Code and Typed Character
+
+Problem: Register listeners and display the mouse coordinates, the key code and the typed character.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+pressed the key "J"; 4) captured the window (after events).
+
+     Mouse clicked at (120, 80)
+     Mouse dragged to (150, 95)
+     Key pressed: code 74 (J)
+     Key typed: character 'J'
+
+
+
+
+                                           Window captured during the test run: after events

@@ -1,0 +1,28 @@
+Unit IV #17 — AWT Form with Model, View and Controller
+
+Problem: Build a small AWT form and separate the data (model), the user interface (view) and the event handling (controller) into different classes.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+typed "Ravi" in text field 1; 5) typed "abc" in text field 2; 6) clicked "Add"; 7) typed "76" in text field 2; 8) clicked "Add"; 9) captured
+the window (register).
+
+
+
+
+
+
+
+
+
+    Added Asha -> [Asha (88)]
+    Marks must be a number -> [Asha (88)]
+    Added Ravi -> [Asha (88), Ravi (76)]
+
+
+
+
+                                             Window captured during the test run: register

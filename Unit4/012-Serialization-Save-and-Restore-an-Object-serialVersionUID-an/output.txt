@@ -1,0 +1,16 @@
+Unit IV #12 — Serialization: Save and Restore an Object; serialVersionUID and transient
+
+Problem: Make a class Serializable, save an object to a file and restore it; show the effect of serialVersionUID and transient.
+
+Verified run output (JDK 21, ran-clean):
+Before saving: Asha, marks 91, password secret123
+Saved to student.ser (75 bytes)
+After loading: Asha, marks 91, password null
+Same object? false, college = LIET
+
+
+Book's expected output:
+Before saving: Asha, marks 91, password secret123
+Saved to student.ser (75 bytes)
+After loading: Asha, marks 91, password null
+Same object? false, college = LIET

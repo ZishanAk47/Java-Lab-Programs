@@ -1,0 +1,20 @@
+Unit IV #11 — Copy Valid Employee Records from One File to Another
+
+Problem: Read employee records from a text file with BufferedReader and write only the valid records to an output file.
+
+Verified run output (JDK 21, ran-clean):
+Rejected: 2,Ravi,abc
+Rejected: 3,,40000
+Rejected: 5,John
+Valid 2, invalid 3. valid.txt contains:
+-> 1,Asha,52000
+-> 4,Meera,61000
+
+
+Book's expected output:
+Rejected: 2,Ravi,abc
+Rejected: 3,,40000
+Rejected: 5,John
+Valid 2, invalid 3. valid.txt contains:
+-> 1,Asha,52000
+-> 4,Meera,61000

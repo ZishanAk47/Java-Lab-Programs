@@ -1,0 +1,20 @@
+Unit IV #20 — Drawing with paint(Graphics): Lines, Rectangles, Ovals, Strings and Colours
+
+Problem: Use paint(Graphics) to draw lines, rectangles, ovals and strings in chosen colours (applet style).
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+Window shown; the drawing is done by paint(Graphics)
+
+
+
+
+
+
+
+
+
+                                        Window captured during the test run: drawing

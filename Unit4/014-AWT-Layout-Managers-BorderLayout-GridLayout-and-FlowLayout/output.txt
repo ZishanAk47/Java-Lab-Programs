@@ -1,0 +1,19 @@
+Unit IV #14 — AWT Layout Managers: BorderLayout, GridLayout and FlowLayout
+
+Problem: Arrange buttons with the three common layout managers in one window and see how each places components. Concepts: BorderLayout, GridLayout, FlowLayout, Panel
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+(layouts).
+
+    Pressed 7
+    Pressed East
+    Pressed OK
+
+
+
+
+                                             Window captured during the test run: layouts

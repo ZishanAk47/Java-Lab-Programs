@@ -1,0 +1,24 @@
+Unit IV #1 — Tokenize a Line: Count, Sum and Average (StringTokenizer and Scanner)
+
+Problem: Read a line of integers, tokenize it, print each integer and compute count, sum and average; repeat the work using Scanner.
+
+Verified run output (JDK 21, ran-clean):
+Line: 12, 7 25 abc 6
+token 12 -> integer 12
+token 7 -> integer 7
+token 25 -> integer 25
+token abc -> not an integer, skipped
+token 6 -> integer 6
+StringTokenizer: count 4, sum 50, average 12.50
+Scanner: count 4, sum 50, average 12.50
+
+
+Book's expected output:
+Line: 12, 7 25 abc 6
+token 12 -> integer 12
+token 7 -> integer 7
+token 25 -> integer 25
+token abc -> not an integer, skipped
+token 6 -> integer 6
+StringTokenizer: count 4, sum 50, average 12.50
+Scanner: count 4, sum 50, average 12.50

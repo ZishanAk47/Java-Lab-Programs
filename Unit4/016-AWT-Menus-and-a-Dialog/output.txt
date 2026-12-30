@@ -1,0 +1,29 @@
+Unit IV #16 — AWT Menus and a Dialog
+
+Problem: Create an AWT Frame with a MenuBar, Menus and MenuItems and a Dialog; handle the menu selections.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+the window (dialog open); 4) clicked "OK"; 5) captured the window (after dialog).
+
+   Menu selected: Open
+   Menu selected: About
+   Dialog closed with OK
+
+
+
+
+                                           Window captured during the test run: dialog open
+
+
+
+
+                                           Window captured during the test run: dialog open
+
+
+
+
+                                           Window captured during the test run: after dialog

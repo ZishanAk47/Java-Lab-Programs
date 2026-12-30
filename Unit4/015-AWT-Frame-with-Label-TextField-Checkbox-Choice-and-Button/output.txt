@@ -1,0 +1,29 @@
+Unit IV #15 — AWT Frame with Label, TextField, Checkbox, Choice and Button
+
+Problem: Create an AWT Frame containing a Label, TextField, Checkbox, Choice and Button arranged with FlowLayout and GridLayout panels.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+selected "IT" in list 1; 4) clicked "Needs hostel"; 5) clicked "Submit"; 6) captured the window (after submit).
+
+
+
+
+
+
+
+
+    Submitted: Fathima, IT, hostel
+
+
+
+
+                                           Window captured during the test run: empty form
+
+
+
+
+                                           Window captured during the test run: after submit

@@ -1,0 +1,12 @@
+Unit IV #8 — DataOutputStream and DataInputStream: Primitive Values
+
+Problem: Write primitive values (int, double, boolean, char) and a String with DataOutputStream and read them back with DataInputStream.
+
+Verified run output (JDK 21, ran-clean):
+File size: 21 bytes
+int 2026, double 9.75, boolean true, char J, String Java
+
+
+Book's expected output:
+File size: 21 bytes
+int 2026, double 9.75, boolean true, char J, String Java

@@ -1,0 +1,19 @@
+Unit IV #19 — Applet Life Cycle: init, start, paint, stop and destroy
+
+Problem: Demonstrate the applet life cycle callbacks and draw text and shapes in paint().
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+init() called
+start() called
+paint() called
+stop() called
+destroy() called
+
+
+
+
+                                        Window captured during the test run: running

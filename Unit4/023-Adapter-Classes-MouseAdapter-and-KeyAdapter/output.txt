@@ -1,0 +1,22 @@
+Unit IV #23 — Adapter Classes: MouseAdapter and KeyAdapter
+
+Problem: Handle mouse and key events by extending MouseAdapter and KeyAdapter and overriding only the needed methods.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+pressed the key "J"; 4) pressed the key "A"; 5) pressed the key "V"; 6) pressed the key "A"; 7) captured the window (after events).
+
+    click at 40,60 -> clicks 1, word ""
+    click at 200,90 -> clicks 2, word ""
+    typed 'J' -> clicks 2, word "J"
+    typed 'A' -> clicks 2, word "JA"
+    typed 'V' -> clicks 2, word "JAV"
+    typed 'A' -> clicks 2, word "JAVA"
+
+
+
+
+                                           Window captured during the test run: after events

@@ -1,0 +1,14 @@
+Unit IV #6 — Copy an Image or PDF with FileInputStream and FileOutputStream
+
+Problem: Copy a binary file (image or PDF) byte by byte with FileInputStream and FileOutputStream; report the bytes copied and close the streams safely.
+
+Verified run output (JDK 21, ran-clean):
+read() calls: 5
+Bytes copied: 77
+Sizes match: true
+
+
+Book's expected output:
+read() calls: 5
+Bytes copied: 77
+Sizes match: true

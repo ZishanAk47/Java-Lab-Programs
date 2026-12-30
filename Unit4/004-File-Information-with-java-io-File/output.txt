@@ -1,0 +1,26 @@
+Unit IV #4 — File Information with java.io.File
+
+Problem: Display whether a file exists, is readable/writable, is a file or directory, and its length; handle an invalid path.
+
+Verified run output (JDK 21, ran-clean):
+Path: report.txt
+ exists: true, readable: true, writable: true
+ file: true, directory: false
+ length: 24 bytes
+Path: data_dir
+ exists: true, readable: true, writable: true
+ file: false, directory: true
+Path: marks.txt
+ does not exist (invalid or missing path)
+
+
+Book's expected output:
+Path: report.txt
+ exists: true, readable: true, writable: true
+ file: true, directory: false
+ length: 24 bytes
+Path: data_dir
+ exists: true, readable: true, writable: true
+ file: false, directory: true
+Path: marks.txt
+ does not exist (invalid or missing path)

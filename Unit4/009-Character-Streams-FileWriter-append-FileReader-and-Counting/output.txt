@@ -1,0 +1,10 @@
+Unit IV #9 — Character Streams: FileWriter (append), FileReader and Counting
+
+Problem: Write text with FileWriter, append more text, then read the file character by character with FileReader and count characters, words and lines. Concepts: FileWriter, FileReader, append mode, character stream
+
+Verified run output (JDK 21, ran-clean):
+characters = 45, words = 7, lines = 2
+
+
+Book's expected output:
+characters = 45, words = 7, lines = 2

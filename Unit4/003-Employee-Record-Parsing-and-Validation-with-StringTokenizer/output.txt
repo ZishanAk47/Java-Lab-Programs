@@ -1,0 +1,18 @@
+Unit IV #3 — Employee Record Parsing and Validation with StringTokenizer
+
+Problem: Read lines of employee data, split them with StringTokenizer, convert the tokens to fields and validate missing or invalid values.
+
+Verified run output (JDK 21, ran-clean):
+OK Employee[id=101, name=Asha, salary=55000.0]
+INVALID 102|Ravi -> expected 3 fields, found 2
+INVALID 10x|John|40000 -> not a number: For input string: "10x"
+INVALID 104|Meera|-500 -> salary cannot be negative
+OK Employee[id=105, name=Kiran, salary=62000.5]
+
+
+Book's expected output:
+OK Employee[id=101, name=Asha, salary=55000.0]
+INVALID 102|Ravi -> expected 3 fields, found 2
+INVALID 10x|John|40000 -> not a number: For input string: "10x"
+INVALID 104|Meera|-500 -> salary cannot be negative
+OK Employee[id=105, name=Kiran, salary=62000.5]

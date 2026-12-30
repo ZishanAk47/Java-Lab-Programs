@@ -1,0 +1,14 @@
+Unit IV #13 — Serialize and Deserialize an Employee Object
+
+Problem: Serialize an Employee object to a file and deserialize it to reconstruct the object.
+
+Verified run output (JDK 21, ran-clean):
+Serialized: 7 Fathima 75000.0 Hyderabad
+Deserialized: 7 Fathima 75000.0 Hyderabad
+Equal contents? true, same object? false
+
+
+Book's expected output:
+Serialized: 7 Fathima 75000.0 Hyderabad
+Deserialized: 7 Fathima 75000.0 Hyderabad
+Equal contents? true, same object? false

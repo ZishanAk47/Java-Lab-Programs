@@ -1,0 +1,20 @@
+Unit IV #21 — Event Sources, Event Classes and Listener Interfaces
+
+Problem: Show several event sources together: a Button (ActionEvent), a Checkbox and a Choice (ItemEvent), a List (ItemEvent) and the window (WindowEvent). Concepts: event source, event object, ActionEvent, ItemEvent, WindowEvent, listener
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+the window (events); 5) closed the window.
+
+    ActionEvent from Button: Save
+    ItemEvent from Checkbox: I agree SELECTED
+    ItemEvent from Choice: Chennai SELECTED
+    WindowEvent: window closing
+
+
+
+
+                                             Window captured during the test run: events

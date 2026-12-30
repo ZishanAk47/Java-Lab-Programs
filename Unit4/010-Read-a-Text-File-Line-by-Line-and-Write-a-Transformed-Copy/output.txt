@@ -1,0 +1,16 @@
+Unit IV #10 — Read a Text File Line by Line and Write a Transformed Copy
+
+Problem: Read a text file line by line with BufferedReader and write a transformed version (numbered, upper case) with BufferedWriter.
+
+Verified run output (JDK 21, ran-clean):
+3 lines transformed. Contents of poem_upper.txt:
+1: TWINKLE TWINKLE LITTLE STAR
+2: HOW I WONDER WHAT YOU ARE
+3: UP ABOVE THE WORLD SO HIGH
+
+
+Book's expected output:
+3 lines transformed. Contents of poem_upper.txt:
+1: TWINKLE TWINKLE LITTLE STAR
+2: HOW I WONDER WHAT YOU ARE
+3: UP ABOVE THE WORLD SO HIGH
