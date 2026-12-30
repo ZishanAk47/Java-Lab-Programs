@@ -1,0 +1,10 @@
+Unit I #28 — Largest of Three Numbers
+
+Problem: Find the largest of three numbers.
+
+Verified run output (JDK 21, ran-clean):
+Largest of 45, 78, 23 = 78
+
+
+Book's expected output:
+Largest of 45, 78, 23 = 78

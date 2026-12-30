@@ -1,0 +1,10 @@
+Unit I #52 — Print Numbers from N to 1
+
+Problem: Print N, N-1, ..., 1 (countdown).
+
+Verified run output (JDK 21, ran-clean):
+10 9 8 7 6 5 4 3 2 1
+
+
+Book's expected output:
+10 9 8 7 6 5 4 3 2 1

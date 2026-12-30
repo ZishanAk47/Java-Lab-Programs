@@ -1,0 +1,10 @@
+Unit I #32 — Grade from Marks
+
+Problem: Print the grade for marks out of 100: A (90+), B (75-89), C (60-74), D (40-59), F (below 40).
+
+Verified run output (JDK 21, ran-clean):
+Marks 82 -> Grade B
+
+
+Book's expected output:
+Marks 82 -> Grade B

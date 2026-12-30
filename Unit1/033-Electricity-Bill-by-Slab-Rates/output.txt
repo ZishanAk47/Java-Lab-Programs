@@ -1,0 +1,10 @@
+Unit I #33 — Electricity Bill by Slab Rates
+
+Problem: Compute an electricity bill: first 100 units Rs 1.50/unit, next 100 Rs 2.50/unit, above 200 Rs 4.00/unit.
+
+Verified run output (JDK 21, ran-clean):
+Units = 250, Bill = Rs 600.00
+
+
+Book's expected output:
+Units = 250, Bill = Rs 600.00

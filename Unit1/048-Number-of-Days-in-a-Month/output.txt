@@ -1,0 +1,10 @@
+Unit I #48 — Number of Days in a Month
+
+Problem: Print the number of days in a month (1-12) for a given year, using switch.
+
+Verified run output (JDK 21, ran-clean):
+Month 2 of 2024 has 29 days
+
+
+Book's expected output:
+Month 2 of 2024 has 29 days

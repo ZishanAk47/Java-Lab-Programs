@@ -1,0 +1,10 @@
+Unit I #58 — Factorial of N
+
+Problem: Compute N! = 1 x 2 x ... x N.
+
+Verified run output (JDK 21, ran-clean):
+10! = 3628800
+
+
+Book's expected output:
+10! = 3628800

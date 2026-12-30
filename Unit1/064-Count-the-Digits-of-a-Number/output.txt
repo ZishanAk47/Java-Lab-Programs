@@ -1,0 +1,10 @@
+Unit I #64 — Count the Digits of a Number
+
+Problem: Count how many digits a whole number has.
+
+Verified run output (JDK 21, ran-clean):
+70452 has 5 digit(s)
+
+
+Book's expected output:
+70452 has 5 digit(s)

@@ -1,0 +1,10 @@
+Unit I #47 — Simple Calculator using switch-case
+
+Problem: Perform +, -, *, / or % on two numbers chosen by an operator character, using switch.
+
+Verified run output (JDK 21, ran-clean):
+20.0 * 8.0 = 160.0
+
+
+Book's expected output:
+20.0 * 8.0 = 160.0

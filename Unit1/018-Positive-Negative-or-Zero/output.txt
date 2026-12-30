@@ -1,0 +1,10 @@
+Unit I #18 — Positive, Negative or Zero
+
+Problem: Tell whether a number is positive, negative or zero.
+
+Verified run output (JDK 21, ran-clean):
+-8 is Negative
+
+
+Book's expected output:
+-8 is Negative

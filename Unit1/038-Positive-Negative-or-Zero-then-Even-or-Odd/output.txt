@@ -1,0 +1,10 @@
+Unit I #38 — Positive, Negative or Zero, then Even or Odd
+
+Problem: Say whether a number is positive, negative or zero, and for non-zero numbers also say even or odd.
+
+Verified run output (JDK 21, ran-clean):
+-14 is Negative and Even
+
+
+Book's expected output:
+-14 is Negative and Even

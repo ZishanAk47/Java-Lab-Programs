@@ -1,0 +1,10 @@
+Unit I #29 — Ticket Pricing by Age
+
+Problem: Compute a cinema ticket price: child (below 12) Rs 100, senior (60+) Rs 120, others Rs 200.
+
+Verified run output (JDK 21, ran-clean):
+Age 65 -> Ticket price Rs 120
+
+
+Book's expected output:
+Age 65 -> Ticket price Rs 120

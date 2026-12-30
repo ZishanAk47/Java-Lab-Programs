@@ -1,0 +1,10 @@
+Unit I #19 — Check Whether Three Numbers Are Equal
+
+Problem: Check whether three numbers a, b and c are all equal.
+
+Verified run output (JDK 21, ran-clean):
+All three numbers are equal
+
+
+Book's expected output:
+All three numbers are equal

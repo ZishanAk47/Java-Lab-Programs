@@ -1,0 +1,10 @@
+Unit I #44 — Clock Angle
+
+Problem: Find the smaller angle between the hour and minute hands for a given time.
+
+Verified run output (JDK 21, ran-clean):
+Angle at 3:30 = 75.0 degrees
+
+
+Book's expected output:
+Angle at 3:30 = 75.0 degrees

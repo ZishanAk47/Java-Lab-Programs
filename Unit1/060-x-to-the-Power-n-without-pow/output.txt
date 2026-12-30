@@ -1,0 +1,10 @@
+Unit I #60 — x to the Power n without pow()
+
+Problem: Compute x raised to n using a loop, including negative n.
+
+Verified run output (JDK 21, ran-clean):
+2.0 ^ 10 = 1024.0
+
+
+Book's expected output:
+2.0 ^ 10 = 1024.0

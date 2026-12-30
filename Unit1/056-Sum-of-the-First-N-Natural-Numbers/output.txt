@@ -1,0 +1,12 @@
+Unit I #56 — Sum of the First N Natural Numbers
+
+Problem: Find 1 + 2 + ... + N with a loop and check it with the formula N(N+1)/2.
+
+Verified run output (JDK 21, ran-clean):
+Sum using loop = 5050
+Sum using formula = 5050
+
+
+Book's expected output:
+Sum using loop = 5050
+Sum using formula = 5050

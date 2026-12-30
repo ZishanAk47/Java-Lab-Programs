@@ -1,0 +1,10 @@
+Unit I #43 — ATM Withdrawal Approval
+
+Problem: Approve a withdrawal only if the amount is a positive multiple of 100, within the balance, and within the daily limit of Rs 20,000.
+
+Verified run output (JDK 21, ran-clean):
+Approved. Collect Rs 4500. Balance: Rs 10500.0
+
+
+Book's expected output:
+Approved. Collect Rs 4500. Balance: Rs 10500.0

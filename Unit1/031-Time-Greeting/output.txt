@@ -1,0 +1,10 @@
+Unit I #31 — Time Greeting
+
+Problem: Given the hour (0-23), print Good Morning, Good Afternoon, Good Evening or Good Night.
+
+Verified run output (JDK 21, ran-clean):
+Good Afternoon
+
+
+Book's expected output:
+Good Afternoon

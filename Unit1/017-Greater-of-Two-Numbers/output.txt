@@ -1,0 +1,10 @@
+Unit I #17 — Greater of Two Numbers
+
+Problem: Display which of two numbers is greater, or say they are equal.
+
+Verified run output (JDK 21, ran-clean):
+45 is greater than 32
+
+
+Book's expected output:
+45 is greater than 32

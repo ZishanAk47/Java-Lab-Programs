@@ -1,0 +1,12 @@
+Unit I #2 — print, println and printf
+
+Problem: Show the difference between print(), println() and printf() using a student name and marks.
+
+Verified run output (JDK 21, ran-clean):
+Java Programming - Unit I
+Name: Asha, Marks: 87, Percent: 87.5
+
+
+Book's expected output:
+Java Programming - Unit I
+Name: Asha, Marks: 87, Percent: 87.5

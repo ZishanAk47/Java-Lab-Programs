@@ -1,0 +1,10 @@
+Unit I #21 — Even or Odd Number
+
+Problem: Check whether a number is even or odd.
+
+Verified run output (JDK 21, ran-clean):
+24 is Even
+
+
+Book's expected output:
+24 is Even

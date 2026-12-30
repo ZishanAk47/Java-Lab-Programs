@@ -1,0 +1,10 @@
+Unit I #46 — Day of the Week from a Number
+
+Problem: Print the day name for a number 1-7 using switch.
+
+Verified run output (JDK 21, ran-clean):
+Wednesday
+
+
+Book's expected output:
+Wednesday

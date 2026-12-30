@@ -1,0 +1,10 @@
+Unit I #62 — Alternating Series 1 - 2 + 3 - 4 + 5 - ...
+
+Problem: Compute 1 - 2 + 3 - 4 + ... up to N terms.
+
+Verified run output (JDK 21, ran-clean):
+Sum of 10 terms = -5
+
+
+Book's expected output:
+Sum of 10 terms = -5

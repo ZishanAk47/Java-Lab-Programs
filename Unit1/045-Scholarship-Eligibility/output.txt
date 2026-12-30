@@ -1,0 +1,10 @@
+Unit I #45 — Scholarship Eligibility
+
+Problem: A student gets a scholarship if marks >= 85 and family income <= Rs 3,00,000, OR if marks >= 95 regardless of income.
+
+Verified run output (JDK 21, ran-clean):
+Eligible for scholarship
+
+
+Book's expected output:
+Eligible for scholarship

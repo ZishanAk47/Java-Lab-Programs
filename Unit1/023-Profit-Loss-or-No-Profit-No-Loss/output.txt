@@ -1,0 +1,10 @@
+Unit I #23 — Profit, Loss or No Profit No Loss
+
+Problem: Compare cost price and selling price and report profit or loss with the amount and percentage.
+
+Verified run output (JDK 21, ran-clean):
+Profit of Rs 150.00 (30.0%)
+
+
+Book's expected output:
+Profit of Rs 150.00 (30.0%)

@@ -1,0 +1,10 @@
+Unit I #36 — Triangle Type from Three Sides
+
+Problem: Given three valid sides, print Equilateral, Isosceles or Scalene.
+
+Verified run output (JDK 21, ran-clean):
+Isosceles triangle
+
+
+Book's expected output:
+Isosceles triangle

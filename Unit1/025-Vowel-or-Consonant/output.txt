@@ -1,0 +1,10 @@
+Unit I #25 — Vowel or Consonant
+
+Problem: Check whether an alphabet letter is a vowel or a consonant.
+
+Verified run output (JDK 21, ran-clean):
+E is a Vowel
+
+
+Book's expected output:
+E is a Vowel

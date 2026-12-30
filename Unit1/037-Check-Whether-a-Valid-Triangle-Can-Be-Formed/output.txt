@@ -1,0 +1,10 @@
+Unit I #37 — Check Whether a Valid Triangle Can Be Formed
+
+Problem: Three sides form a triangle only if every pair adds up to more than the third side.
+
+Verified run output (JDK 21, ran-clean):
+3, 4, 5 can form a triangle
+
+
+Book's expected output:
+3, 4, 5 can form a triangle

@@ -1,0 +1,12 @@
+Unit I #49 — switch with Strings and the Arrow Form
+
+Problem: Use a switch on a String, case grouping, and the modern arrow-form switch expression (Java 14+). Concepts: switch, String case, switch expression
+
+Verified run output (JDK 21, ran-clean):
+SAT is a weekend day
+Month 4: Summer
+
+
+Book's expected output:
+SAT is a weekend day
+Month 4: Summer

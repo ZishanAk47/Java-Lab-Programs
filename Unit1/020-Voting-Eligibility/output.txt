@@ -1,0 +1,10 @@
+Unit I #20 — Voting Eligibility
+
+Problem: A person may vote if the age is 18 or more. Print eligibility and the years left if not eligible.
+
+Verified run output (JDK 21, ran-clean):
+Age 19: Eligible to vote
+
+
+Book's expected output:
+Age 19: Eligible to vote

@@ -1,0 +1,10 @@
+Unit I #57 — Sum of Even and Odd Numbers Separately
+
+Problem: Add the even numbers and the odd numbers from 1 to N separately.
+
+Verified run output (JDK 21, ran-clean):
+Even sum = 30, Odd sum = 25
+
+
+Book's expected output:
+Even sum = 30, Odd sum = 25

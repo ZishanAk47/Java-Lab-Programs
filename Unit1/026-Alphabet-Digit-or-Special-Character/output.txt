@@ -1,0 +1,10 @@
+Unit I #26 — Alphabet, Digit or Special Character
+
+Problem: Classify a character as an alphabet letter, a digit or a special character using Character methods.
+
+Verified run output (JDK 21, ran-clean):
+# is a Special character
+
+
+Book's expected output:
+# is a Special character

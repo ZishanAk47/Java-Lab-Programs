@@ -1,0 +1,10 @@
+Unit I #30 — Age Category
+
+Problem: Print the age category: Child (0-12), Teen (13-19), Adult (20-59), Senior (60+).
+
+Verified run output (JDK 21, ran-clean):
+Age 16: Teen
+
+
+Book's expected output:
+Age 16: Teen

@@ -1,0 +1,16 @@
+Unit I #50 — The Same Task with for, while and do-while
+
+Problem: Print the multiples of 3 up to 15 with each loop type and show that do-while runs at least once. Concepts: for, while, do-while
+
+Verified run output (JDK 21, ran-clean):
+for: 3 6 9 12 15 
+while: 3 6 9 12 15 
+do-while: 3 6 9 12 15 
+do-while body ran once even though n = 100 > 15
+
+
+Book's expected output:
+for: 3 6 9 12 15
+while: 3 6 9 12 15
+do-while: 3 6 9 12 15
+do-while body ran once even though n = 100 > 15

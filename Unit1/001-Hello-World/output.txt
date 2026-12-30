@@ -1,0 +1,10 @@
+Unit I #1 — Hello World
+
+Problem: Display the message Hello, World! on the screen. This is the traditional first program in every language.
+
+Verified run output (JDK 21, ran-clean):
+Hello, World!
+
+
+Book's expected output:
+Hello, World!

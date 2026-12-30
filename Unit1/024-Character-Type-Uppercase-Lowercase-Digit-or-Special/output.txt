@@ -1,0 +1,10 @@
+Unit I #24 — Character Type: Uppercase, Lowercase, Digit or Special
+
+Problem: Classify a character as uppercase letter, lowercase letter, digit or special character.
+
+Verified run output (JDK 21, ran-clean):
+G is an Uppercase letter
+
+
+Book's expected output:
+G is an Uppercase letter

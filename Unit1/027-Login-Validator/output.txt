@@ -1,0 +1,10 @@
+Unit I #27 — Login Validator
+
+Problem: Check a username and password against stored values.
+
+Verified run output (JDK 21, ran-clean):
+Login successful. Welcome admin!
+
+
+Book's expected output:
+Login successful. Welcome admin!

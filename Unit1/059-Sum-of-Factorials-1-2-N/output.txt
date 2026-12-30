@@ -1,0 +1,10 @@
+Unit I #59 — Sum of Factorials 1! + 2! + ... + N!
+
+Problem: Add the factorials of 1 to N.
+
+Verified run output (JDK 21, ran-clean):
+1! + 2! + ... + 5! = 153
+
+
+Book's expected output:
+1! + 2! + ... + 5! = 153

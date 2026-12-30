@@ -1,0 +1,10 @@
+Unit I #16 — Divisibility Check by 3 and 5
+
+Problem: Check whether a number is divisible by both 3 and 5.
+
+Verified run output (JDK 21, ran-clean):
+15 is divisible by both 3 and 5
+
+
+Book's expected output:
+15 is divisible by both 3 and 5

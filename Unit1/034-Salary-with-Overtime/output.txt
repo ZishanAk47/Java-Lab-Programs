@@ -1,0 +1,10 @@
+Unit I #34 — Salary with Overtime
+
+Problem: Pay Rs 200 per hour for up to 40 hours, and 1.5 times that rate for each overtime hour.
+
+Verified run output (JDK 21, ran-clean):
+Hours = 46, Salary = Rs 9800.00
+
+
+Book's expected output:
+Hours = 46, Salary = Rs 9800.00

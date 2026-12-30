@@ -1,0 +1,12 @@
+Unit I #63 — Sine Series x - x^3/3! + x^5/5! - ...
+
+Problem: Compute sin(x) (x in degrees) from the series and compare with Math.sin.
+
+Verified run output (JDK 21, ran-clean):
+Series sin(30) = 0.500000
+Math.sin(30) = 0.500000
+
+
+Book's expected output:
+Series sin(30) = 0.500000
+Math.sin(30) = 0.500000

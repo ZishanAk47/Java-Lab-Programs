@@ -1,0 +1,20 @@
+Unit I #4 — Type Conversion, Casting and Promotion
+
+Problem: Show widening conversion, narrowing casts and type promotion in expressions. Concepts: Widening, narrowing, casting, promotion
+
+Verified run output (JDK 21, ran-clean):
+int to double: 87.0
+(int) 99.99 = 99
+(byte) 300 = 44
+byte + byte = 30
+Code of A = 65, next char = B
+7 / 2 = 3, 7 / 2.0 = 3.5
+
+
+Book's expected output:
+int to double: 87.0
+(int) 99.99 = 99
+(byte) 300 = 44
+byte + byte = 30
+Code of A = 65, next char = B
+7 / 2 = 3, 7 / 2.0 = 3.5
