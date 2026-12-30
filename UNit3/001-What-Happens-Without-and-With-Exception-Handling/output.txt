@@ -1,0 +1,28 @@
+Unit III #1 — What Happens Without and With Exception Handling
+
+Problem: Show that an unhandled exception stops the method at once, and that try-catch lets the program recover and continue. Concepts: exception, try, catch, flow of control, stack trace
+
+Verified run output (JDK 21, ran-clean):
+Trying 10 / 2
+Result = 5
+-- next pair --
+Trying 7 / 0
+Caught: java.lang.ArithmeticException: / by zero
+-- next pair --
+Trying 9 / 3
+Result = 3
+-- next pair --
+End of program reached
+
+
+Book's expected output:
+Trying 10 / 2
+Result = 5
+-- next pair --
+Trying 7 / 0
+Caught: java.lang.ArithmeticException: / by zero
+-- next pair --
+Trying 9 / 3
+Result = 3
+-- next pair --
+End of program reached

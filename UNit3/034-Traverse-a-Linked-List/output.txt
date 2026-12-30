@@ -1,0 +1,12 @@
+Unit III #34 — Traverse a Linked List
+
+Problem: Create a singly linked list and traverse it to print the elements, their count and their sum.
+
+Verified run output (JDK 21, ran-clean):
+10 -> 20 -> 30 -> null
+Nodes = 3, Sum = 60
+
+
+Book's expected output:
+10 -> 20 -> 30 -> null
+Nodes = 3, Sum = 60

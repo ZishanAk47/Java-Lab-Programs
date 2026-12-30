@@ -1,0 +1,10 @@
+Unit III #41 — Merge Two Sorted Linked Lists
+
+Problem: Merge two sorted linked lists into one sorted list.
+
+Verified run output (JDK 21, ran-clean):
+1 -> 2 -> 3 -> 4 -> 7 -> 8 -> 10 -> null
+
+
+Book's expected output:
+1 -> 2 -> 3 -> 4 -> 7 -> 8 -> 10 -> null

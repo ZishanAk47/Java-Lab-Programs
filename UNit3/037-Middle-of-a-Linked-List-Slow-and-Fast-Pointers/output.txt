@@ -1,0 +1,12 @@
+Unit III #37 — Middle of a Linked List (Slow and Fast Pointers)
+
+Problem: Find the middle node of a linked list in one pass.
+
+Verified run output (JDK 21, ran-clean):
+Middle of 1..5 = 3
+Middle of 1..6 = 4
+
+
+Book's expected output:
+Middle of 1..5 = 3
+Middle of 1..6 = 4

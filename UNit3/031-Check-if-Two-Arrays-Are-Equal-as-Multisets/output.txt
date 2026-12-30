@@ -1,0 +1,12 @@
+Unit III #31 — Check if Two Arrays Are Equal (as Multisets)
+
+Problem: Check whether two arrays contain the same elements with the same counts, in any order.
+
+Verified run output (JDK 21, ran-clean):
+Same elements (any order)? true
+Arrays.equals (same order)? false
+
+
+Book's expected output:
+Same elements (any order)? true
+Arrays.equals (same order)? false

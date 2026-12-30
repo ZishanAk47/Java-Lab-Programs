@@ -1,0 +1,12 @@
+Unit III #32 — Count Subarrays with Sum Equal to K
+
+Problem: Count the contiguous subarrays whose sum is exactly K.
+
+Verified run output (JDK 21, ran-clean):
+Array: [1, 2, 3, -2, 5, 1], K = 6
+Subarrays with sum K: 3
+
+
+Book's expected output:
+Array: [1, 2, 3, -2, 5, 1], K = 6
+Subarrays with sum K: 3

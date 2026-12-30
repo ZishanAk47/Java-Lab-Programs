@@ -1,0 +1,20 @@
+Unit III #6 — Marks Validation: throw, throws, Multiple catch and finally
+
+Problem: Validate marks/age with a method that throws exceptions; declare them with throws, handle several cases with multiple catch blocks and use finally.
+
+Verified run output (JDK 21, ran-clean):
+Asha: valid (marks 88, age 19)
+finally: record 1 checked
+Ravi: invalid marks -> marks must be 0-100, got 120
+finally: record 2 checked
+John: invalid data -> age cannot be negative: -3
+finally: record 3 checked
+
+
+Book's expected output:
+Asha: valid (marks 88, age 19)
+finally: record 1 checked
+Ravi: invalid marks -> marks must be 0-100, got 120
+finally: record 2 checked
+John: invalid data -> age cannot be negative: -3
+finally: record 3 checked

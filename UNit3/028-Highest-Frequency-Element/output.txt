@@ -1,0 +1,12 @@
+Unit III #28 — Highest Frequency Element
+
+Problem: Find the element that occurs the most times in an array.
+
+Verified run output (JDK 21, ran-clean):
+Frequencies: {4=4, 1=1, 2=3, 3=1}
+Highest frequency element: 4 (4 times)
+
+
+Book's expected output:
+Frequencies: {4=4, 1=1, 2=3, 3=1}
+Highest frequency element: 4 (4 times)

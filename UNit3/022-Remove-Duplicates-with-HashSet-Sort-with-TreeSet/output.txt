@@ -1,0 +1,16 @@
+Unit III #22 — Remove Duplicates with HashSet, Sort with TreeSet
+
+Problem: Read values that contain duplicates, remove duplicates with a HashSet, then put them in a TreeSet to show them sorted.
+
+Verified run output (JDK 21, ran-clean):
+Input: 42 17 42 8 99 17 8 23
+Duplicates removed: 3
+Unique (sorted, TreeSet): [8, 17, 23, 42, 99]
+Unique (descending): [99, 42, 23, 17, 8]
+
+
+Book's expected output:
+Input: 42 17 42 8 99 17 8 23
+Duplicates removed: 3
+Unique (sorted, TreeSet): [8, 17, 23, 42, 99]
+Unique (descending): [99, 42, 23, 17, 8]

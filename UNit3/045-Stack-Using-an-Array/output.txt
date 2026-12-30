@@ -1,0 +1,26 @@
+Unit III #45 — Stack Using an Array
+
+Problem: Implement a stack (LIFO) of integers using an array with push, pop, peek and checks for overflow/underflow.
+
+Verified run output (JDK 21, ran-clean):
+Pushed 10
+Pushed 20
+Pushed 30
+Overflow: cannot push 40
+Peek = 30
+Popped 30
+Popped 20
+Popped 10
+Underflow: stack is empty
+
+
+Book's expected output:
+Pushed 10
+Pushed 20
+Pushed 30
+Overflow: cannot push 40
+Peek = 30
+Popped 30
+Popped 20
+Popped 10
+Underflow: stack is empty

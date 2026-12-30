@@ -1,0 +1,12 @@
+Unit III #48 — Queue Using Two Stacks
+
+Problem: Implement a queue using two stacks.
+
+Verified run output (JDK 21, ran-clean):
+Dequeued 10
+Remaining in order: 20 30 40
+
+
+Book's expected output:
+Dequeued 10
+Remaining in order: 20 30 40

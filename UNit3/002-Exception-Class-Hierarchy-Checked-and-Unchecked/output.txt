@@ -1,0 +1,22 @@
+Unit III #2 — Exception Class Hierarchy: Checked and Unchecked
+
+Problem: Print the superclass chain of common exceptions and classify each one as checked or unchecked. Concepts: Throwable, Exception, Error, RuntimeException, checked vs unchecked
+
+Verified run output (JDK 21, ran-clean):
+[unchecked] ArithmeticException -> RuntimeException -> Exception -> Throwable
+[unchecked] NullPointerException -> RuntimeException -> Exception -> Throwable
+[unchecked] NumberFormatException -> IllegalArgumentException -> RuntimeException -> Exception -> Throwable
+[checked] IOException -> Exception -> Throwable
+[checked] FileNotFoundException -> IOException -> Exception -> Throwable
+[checked] InterruptedException -> Exception -> Throwable
+[unchecked] OutOfMemoryError -> VirtualMachineError -> Error -> Throwable
+
+
+Book's expected output:
+[unchecked] ArithmeticException -> RuntimeException -> Exception -> Throwable
+[unchecked] NullPointerException -> RuntimeException -> Exception -> Throwable
+[unchecked] NumberFormatException -> IllegalArgumentException -> RuntimeException -> Exception -> Throwable
+[checked] IOException -> Exception -> Throwable
+[checked] FileNotFoundException -> IOException -> Exception -> Throwable
+[checked] InterruptedException -> Exception -> Throwable
+[unchecked] OutOfMemoryError -> VirtualMachineError -> Error -> Throwable

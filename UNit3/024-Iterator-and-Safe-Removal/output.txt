@@ -1,0 +1,14 @@
+Unit III #24 — Iterator and Safe Removal
+
+Problem: Traverse a collection with an Iterator and remove selected elements with Iterator.remove(); contrast with removing directly in a for-each loop.
+
+Verified run output (JDK 21, ran-clean):
+After Iterator.remove(): [78, 91, 40]
+Removal inside for-each -> ConcurrentModificationException
+After removeIf(): [78, 91, 40]
+
+
+Book's expected output:
+After Iterator.remove(): [78, 91, 40]
+Removal inside for-each -> ConcurrentModificationException
+After removeIf(): [78, 91, 40]

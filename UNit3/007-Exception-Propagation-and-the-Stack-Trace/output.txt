@@ -1,0 +1,22 @@
+Unit III #7 — Exception Propagation and the Stack Trace
+
+Problem: Throw an exception three method calls deep and see how it travels up the call stack until a method catches it. Concepts: propagation, call stack, stack trace
+
+Verified run output (JDK 21, ran-clean):
+level3: throwing
+level1 caught: not supported yet
+at level3
+at level2
+at level1
+at main
+main continues
+
+
+Book's expected output:
+level3: throwing
+level1 caught: not supported yet
+at level3
+at level2
+at level1
+at main
+main continues

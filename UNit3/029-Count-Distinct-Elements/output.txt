@@ -1,0 +1,12 @@
+Unit III #29 — Count Distinct Elements
+
+Problem: Count the number of distinct (different) elements in an array.
+
+Verified run output (JDK 21, ran-clean):
+Distinct count = 4
+Distinct (sorted) = [1, 3, 5, 9]
+
+
+Book's expected output:
+Distinct count = 4
+Distinct (sorted) = [1, 3, 5, 9]

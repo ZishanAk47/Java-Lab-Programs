@@ -1,0 +1,12 @@
+Unit III #47 — Stack Using Two Queues
+
+Problem: Implement a stack using two queues.
+
+Verified run output (JDK 21, ran-clean):
+Top = 3
+Popped: 3 2 1
+
+
+Book's expected output:
+Top = 3
+Popped: 3 2 1

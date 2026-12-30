@@ -1,0 +1,18 @@
+Unit III #20 — Student Objects in ArrayList and LinkedList
+
+Problem: Store student objects in an ArrayList and a LinkedList; insert, delete, search and traverse, and compare the two.
+
+Verified run output (JDK 21, ran-clean):
+ArrayList after inserts: [1-Asha, 2-Ravi, 3-John]
+ArrayList after delete: [1-Asha, 2-Ravi], Ravi at index 1
+LinkedList after inserts: [1-Asha, 2-Ravi, 3-John]
+LinkedList after delete: [1-Asha, 2-Ravi], Ravi at index 1
+LinkedList traversal: 0-Zoya 1-Asha
+
+
+Book's expected output:
+ArrayList after inserts: [1-Asha, 2-Ravi, 3-John]
+ArrayList after delete: [1-Asha, 2-Ravi], Ravi at index 1
+LinkedList after inserts: [1-Asha, 2-Ravi, 3-John]
+LinkedList after delete: [1-Asha, 2-Ravi], Ravi at index 1
+LinkedList traversal: 0-Zoya 1-Asha

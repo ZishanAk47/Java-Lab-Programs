@@ -1,0 +1,12 @@
+Unit III #43 — Intersection Point of Two Linked Lists
+
+Problem: Find the node where two singly linked lists join (share the same nodes).
+
+Verified run output (JDK 21, ran-clean):
+Lists meet at node 8
+Separate lists meet? null
+
+
+Book's expected output:
+Lists meet at node 8
+Separate lists meet? null

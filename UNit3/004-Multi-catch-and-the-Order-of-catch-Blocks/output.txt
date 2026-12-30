@@ -1,0 +1,16 @@
+Unit III #4 — Multi-catch and the Order of catch Blocks
+
+Problem: Catch two different exceptions in one catch block (Java 7 multi-catch) and show the general handler last. Concepts: multi-catch, catch order
+
+Verified run output (JDK 21, ran-clean):
+Value = 5
+Calculation problem: ArithmeticException
+Calculation problem: ArrayIndexOutOfBoundsException
+Other problem: NullPointerException
+
+
+Book's expected output:
+Value = 5
+Calculation problem: ArithmeticException
+Calculation problem: ArrayIndexOutOfBoundsException
+Other problem: NullPointerException

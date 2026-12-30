@@ -1,0 +1,33 @@
+Unit III #17 — Producer-Consumer with wait() and notifyAll()
+
+Problem: Create a bounded buffer shared by a producer and a consumer; coordinate them with wait() and notifyAll().
+
+Verified run output (JDK 21, ran-clean):
+Produced 1 (buffer 1)
+Produced 2 (buffer 2)
+Consumed 1 (buffer 1)
+Consumed 2 (buffer 0)
+Produced 3 (buffer 1)
+Produced 4 (buffer 2)
+Consumed 3 (buffer 1)
+Produced 5 (buffer 2)
+Consumed 4 (buffer 1)
+Consumed 5 (buffer 0)
+Total consumed = 15
+
+
+Book's expected output:
+    Produced 1 (buffer 1)
+    Produced 2 (buffer 2)
+    Consumed 1 (buffer 1)
+    Consumed 2 (buffer 0)
+    Produced 3 (buffer 1)
+    Produced 4 (buffer 2)
+    Consumed 3 (buffer 1)
+    Consumed 4 (buffer 0)
+    Produced 5 (buffer 1)
+    Consumed 5 (buffer 0)
+    Total consumed = 15
+
+Threads run at the same time, so lines printed by different threads may appear in a different order on your computer or in the online
+compiler. The results (totals, final states) stay the same.

@@ -1,0 +1,10 @@
+Unit III #33 — Longest Subarray with Sum K
+
+Problem: Find the length (and position) of the longest contiguous subarray whose sum is K.
+
+Verified run output (JDK 21, ran-clean):
+Longest length = 4 -> [5, 2, 7, 1]
+
+
+Book's expected output:
+Longest length = 4 -> [5, 2, 7, 1]

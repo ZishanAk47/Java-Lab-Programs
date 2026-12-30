@@ -1,0 +1,26 @@
+Unit III #26 — Word Frequency with HashMap; Legacy Vector, Stack, Hashtable, Enumeration
+
+Problem: Count word frequencies with a HashMap and traverse its entries; then demonstrate the legacy classes Vector, Stack, Hashtable and Enumeration and name their modern replacements.
+
+Verified run output (JDK 21, ran-clean):
+and = 2
+bird = 1
+cat = 1
+dog = 1
+the = 3
+keySet: [and, bird, cat, dog, the]
+Vector via Enumeration: red green blue
+Stack pop -> 3, peek -> 2
+Hashtable get CSE -> 120, size 2
+
+
+Book's expected output:
+and = 2
+bird = 1
+cat = 1
+dog = 1
+the = 3
+keySet: [and, bird, cat, dog, the]
+Vector via Enumeration: red green blue
+Stack pop -> 3, peek -> 2
+Hashtable get CSE -> 120, size 2

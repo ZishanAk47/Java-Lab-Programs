@@ -1,0 +1,22 @@
+Unit III #25 — Working with Maps: HashMap, LinkedHashMap and TreeMap
+
+Problem: Compare the three Map classes and use the common Map methods and the three views keySet, values and entrySet. Concepts: Map, HashMap, LinkedHashMap, TreeMap, keySet, values, entrySet
+
+Verified run output (JDK 21, ran-clean):
+HashMap: {Meera=88, Ravi=81, Asha=92, John=75}
+LinkedHashMap: {Ravi=81, Asha=92, John=75, Meera=88}
+TreeMap: {Asha=92, John=75, Meera=88, Ravi=81}
+get(Zoya) = null, getOrDefault = -1
+keySet [Asha, John, Meera, Ravi], values [92, 75, 88, 85]
+Total = 340, has value 92? true
+firstKey Asha, lastKey Ravi, before J {Asha=92}
+
+
+Book's expected output:
+HashMap: {Meera=88, Ravi=81, Asha=92, John=75}
+LinkedHashMap: {Ravi=81, Asha=92, John=75, Meera=88}
+TreeMap: {Asha=92, John=75, Meera=88, Ravi=81}
+get(Zoya) = null, getOrDefault = -1
+keySet [Asha, John, Meera, Ravi], values [92, 75, 88, 85]
+Total = 340, has value 92? true
+firstKey Asha, lastKey Ravi, before J {Asha=92}

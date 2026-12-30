@@ -1,0 +1,16 @@
+Unit III #3 — Checked IOException and Unchecked RuntimeException
+
+Problem: Handle a checked IOException and demonstrate an unchecked RuntimeException; show the difference and the benefit of handling.
+
+Verified run output (JDK 21, ran-clean):
+Checked -> FileNotFoundException: marks_missing.txt (No such file or directory)
+Unchecked -> NumberFormatException: For input string: "abc"
+Program continues normally after both errors.
+
+
+Book's expected output:
+   Checked -> FileNotFoundException: marks_missing.txt (The system cannot find the file specified)
+   Unchecked -> NumberFormatException: For input string: "abc"
+   Program continues normally after both errors.
+
+Some values in this output change from run to run (or from one operating system to another); the rest of the output is always the same.

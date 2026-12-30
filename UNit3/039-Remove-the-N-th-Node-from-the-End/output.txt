@@ -1,0 +1,14 @@
+Unit III #39 — Remove the N-th Node from the End
+
+Problem: Remove the N-th node from the end of a linked list in one pass.
+
+Verified run output (JDK 21, ran-clean):
+10 -> 20 -> 30 -> 40 -> 50 -> null
+10 -> 20 -> 30 -> 50 -> null
+20 -> 30 -> 50 -> null
+
+
+Book's expected output:
+10 -> 20 -> 30 -> 40 -> 50 -> null
+10 -> 20 -> 30 -> 50 -> null
+20 -> 30 -> 50 -> null

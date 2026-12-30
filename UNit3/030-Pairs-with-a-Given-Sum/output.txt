@@ -1,0 +1,14 @@
+Unit III #30 — Pairs with a Given Sum
+
+Problem: Find all pairs of elements whose sum equals a target.
+
+Verified run output (JDK 21, ran-clean):
+Pair: (8, 2)
+Pair: (7, 3)
+Number of pairs with sum 10 = 2
+
+
+Book's expected output:
+Pair: (8, 2)
+Pair: (7, 3)
+Number of pairs with sum 10 = 2

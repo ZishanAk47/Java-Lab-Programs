@@ -1,0 +1,24 @@
+Unit III #23 — HashSet, LinkedHashSet and TreeSet: Order and Set Operations
+
+Problem: Compare the ordering of the three Set classes and perform union, intersection and difference; use TreeSet navigation methods. Concepts: HashSet, LinkedHashSet, TreeSet, set operations, NavigableSet
+
+Verified run output (JDK 21, ran-clean):
+HashSet: [apple, pear, kiwi, mango]
+LinkedHashSet: [pear, apple, mango, kiwi]
+TreeSet: [apple, kiwi, mango, pear]
+A = [1, 2, 3, 4, 5], B = [4, 5, 6, 7]
+Union [1, 2, 3, 4, 5, 6, 7], Intersection [4, 5], A - B [1, 2, 3]
+first 35, last 91
+below 60 [35, 48], 60 and above [62, 77, 91]
+ceiling(50) 62, floor(50) 48
+
+
+Book's expected output:
+HashSet: [apple, pear, kiwi, mango]
+LinkedHashSet: [pear, apple, mango, kiwi]
+TreeSet: [apple, kiwi, mango, pear]
+A = [1, 2, 3, 4, 5], B = [4, 5, 6, 7]
+Union [1, 2, 3, 4, 5, 6, 7], Intersection [4, 5], A - B [1, 2, 3]
+first 35, last 91
+below 60 [35, 48], 60 and above [62, 77, 91]
+ceiling(50) 62, floor(50) 48

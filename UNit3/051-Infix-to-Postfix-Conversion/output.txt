@@ -1,0 +1,16 @@
+Unit III #51 — Infix to Postfix Conversion
+
+Problem: Convert an infix expression such as a+b*(c-d) to postfix.
+
+Verified run output (JDK 21, ran-clean):
+a+b*c -> abc*+
+a+b*(c-d) -> abcd-*+
+(a+b)*(c+d) -> ab+cd+*
+a^b^c -> abc^^
+
+
+Book's expected output:
+a+b*c -> abc*+
+a+b*(c-d) -> abcd-*+
+(a+b)*(c+d) -> ab+cd+*
+a^b^c -> abc^^

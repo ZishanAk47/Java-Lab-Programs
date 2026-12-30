@@ -1,0 +1,24 @@
+Unit III #5 — finally Always Runs (Even with return); Nested try
+
+Problem: Show that finally runs after normal completion, after an exception, and even when the try block returns. Concepts: finally, nested try, exception propagation
+
+Verified run output (JDK 21, ran-clean):
+finally runs for case 0
+ -> normal end
+finally runs for case 1
+ -> caught: problem in case 1
+finally runs for case 2
+ -> returned from try
+inner finally
+outer catch: ClassCastException
+
+
+Book's expected output:
+finally runs for case 0
+ -> normal end
+finally runs for case 1
+ -> caught: problem in case 1
+finally runs for case 2
+ -> returned from try
+inner finally
+outer catch: ClassCastException

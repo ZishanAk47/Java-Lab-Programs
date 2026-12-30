@@ -1,0 +1,23 @@
+Unit III #18 — Deadlock and Its Prevention by Lock Ordering
+
+Problem: Model two threads that need two shared locks; show a deadlock, explain the conditions, and fix it with a consistent lock order.
+
+Verified run output (JDK 21, ran-clean):
+Part 1: opposite lock order
+Deadlocked threads found: 2
+Part 2: same lock order (A then B)
+T3 got both locks
+T4 got both locks
+No deadlock: both threads finished
+
+
+Book's expected output:
+   Part 1: opposite lock order
+   Deadlocked threads found: 2
+   Part 2: same lock order (A then B)
+   T4 got both locks
+   T3 got both locks
+   No deadlock: both threads finished
+
+Threads run at the same time, so lines printed by different threads may appear in a different order on your computer or in the online
+compiler. The results (totals, final states) stay the same.

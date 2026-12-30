@@ -1,0 +1,32 @@
+Unit III #46 — Queue Using an Array (Circular)
+
+Problem: Implement a queue (FIFO) using a circular array with enqueue, dequeue and peek.
+
+Verified run output (JDK 21, ran-clean):
+Enqueued 1
+Enqueued 2
+Enqueued 3
+Queue full: cannot add 4
+Dequeued 1
+Enqueued 4
+Front = 2
+Dequeued 2
+Dequeued 3
+Dequeued 4
+Queue empty
+Dequeued -1
+
+
+Book's expected output:
+Enqueued 1
+Enqueued 2
+Enqueued 3
+Queue full: cannot add 4
+Dequeued 1
+Enqueued 4
+Front = 2
+Dequeued 2
+Dequeued 3
+Dequeued 4
+Queue empty
+Dequeued -1

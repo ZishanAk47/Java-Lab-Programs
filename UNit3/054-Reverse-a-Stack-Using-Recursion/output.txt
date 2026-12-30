@@ -1,0 +1,12 @@
+Unit III #54 — Reverse a Stack Using Recursion
+
+Problem: Reverse a stack using recursion only (no loop and no extra stack).
+
+Verified run output (JDK 21, ran-clean):
+Stack (top first): [5, 4, 3, 2, 1]
+Reversed (top first): [1, 2, 3, 4, 5]
+
+
+Book's expected output:
+Stack (top first): [5, 4, 3, 2, 1]
+Reversed (top first): [1, 2, 3, 4, 5]

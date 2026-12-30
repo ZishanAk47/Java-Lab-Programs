@@ -1,0 +1,12 @@
+Unit III #44 — Remove Duplicates from a Sorted Linked List
+
+Problem: Remove repeated values from a sorted linked list so each value appears once.
+
+Verified run output (JDK 21, ran-clean):
+1 -> 1 -> 2 -> 3 -> 3 -> 3 -> 4 -> null
+1 -> 2 -> 3 -> 4 -> null
+
+
+Book's expected output:
+1 -> 1 -> 2 -> 3 -> 3 -> 3 -> 4 -> null
+1 -> 2 -> 3 -> 4 -> null

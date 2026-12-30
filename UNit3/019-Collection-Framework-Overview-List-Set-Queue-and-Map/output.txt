@@ -1,0 +1,20 @@
+Unit III #19 — Collection Framework Overview: List, Set, Queue and Map
+
+Problem: Use List, Set, Queue and Map references with suitable implementations; add, remove, search and traverse elements.
+
+Verified run output (JDK 21, ran-clean):
+List: [Java, Python, Java, Go], contains Python? true, index 0 = Java
+Set: [Ada, Go, Java, Python]
+Queue poll -> first, peek -> second, left [second, third]
+Map: Asha -> 92
+Map: Ravi -> 81
+Asha's marks: 92, has key Zoya? false
+
+
+Book's expected output:
+List: [Java, Python, Java, Go], contains Python? true, index 0 = Java
+Set: [Ada, Go, Java, Python]
+Queue poll -> first, peek -> second, left [second, third]
+Map: Asha -> 92
+Map: Ravi -> 81
+Asha's marks: 92, has key Zoya? false

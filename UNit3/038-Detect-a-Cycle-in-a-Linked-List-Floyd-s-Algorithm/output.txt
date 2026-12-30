@@ -1,0 +1,12 @@
+Unit III #38 — Detect a Cycle in a Linked List (Floyd's Algorithm)
+
+Problem: Check whether a linked list contains a cycle (a node whose next leads back to an earlier node).
+
+Verified run output (JDK 21, ran-clean):
+Cycle before linking? false
+Cycle after linking 5 -> 2? true
+
+
+Book's expected output:
+Cycle before linking? false
+Cycle after linking 5 -> 2? true

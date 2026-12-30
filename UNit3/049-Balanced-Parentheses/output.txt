@@ -1,0 +1,16 @@
+Unit III #49 — Balanced Parentheses
+
+Problem: Check whether a string of brackets (), [] and {} is balanced.
+
+Verified run output (JDK 21, ran-clean):
+{[()()]} -> Balanced
+([)] -> Not balanced
+((() -> Not balanced
+a(b[c]{d}e)f -> Balanced
+
+
+Book's expected output:
+{[()()]} -> Balanced
+([)] -> Not balanced
+((() -> Not balanced
+a(b[c]{d}e)f -> Balanced

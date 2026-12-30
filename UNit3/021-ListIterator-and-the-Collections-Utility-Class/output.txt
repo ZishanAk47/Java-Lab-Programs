@@ -1,0 +1,18 @@
+Unit III #21 — ListIterator and the Collections Utility Class
+
+Problem: Traverse a list in both directions with ListIterator, change elements with set(), and use Collections.sort, reverse, max, min, frequency and unmodifiableList. Concepts: ListIterator, Collections class
+
+Verified run output (JDK 21, ran-clean):
+Backwards: Asha John Asha Ravi
+Sorted [Asha, Asha, John, Ravi]
+Reversed [Ravi, John, Asha, Asha]
+max Ravi, min Asha, frequency(Asha) 2
+Read-only list: add() not allowed
+
+
+Book's expected output:
+Backwards: Asha John Asha Ravi
+Sorted [Asha, Asha, John, Ravi]
+Reversed [Ravi, John, Asha, Asha]
+max Ravi, min Asha, frequency(Asha) 2
+Read-only list: add() not allowed

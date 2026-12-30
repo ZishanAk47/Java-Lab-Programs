@@ -1,0 +1,14 @@
+Unit III #42 — Check if a Linked List Is a Palindrome
+
+Problem: Check whether the values of a linked list read the same forwards and backwards.
+
+Verified run output (JDK 21, ran-clean):
+1 2 3 2 1 -> true
+1 2 2 1 -> true
+1 2 3 -> false
+
+
+Book's expected output:
+1 2 3 2 1 -> true
+1 2 2 1 -> true
+1 2 3 -> false

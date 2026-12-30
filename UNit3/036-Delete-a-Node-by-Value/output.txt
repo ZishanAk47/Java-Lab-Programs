@@ -1,0 +1,16 @@
+Unit III #36 — Delete a Node by Value
+
+Problem: Delete the first node that contains a given value.
+
+Verified run output (JDK 21, ran-clean):
+5 -> 10 -> 15 -> 20 -> null
+5 -> 10 -> 20 -> null
+10 -> 20 -> null
+99 not found
+
+
+Book's expected output:
+5 -> 10 -> 15 -> 20 -> null
+5 -> 10 -> 20 -> null
+10 -> 20 -> null
+99 not found

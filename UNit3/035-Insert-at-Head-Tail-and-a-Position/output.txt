@@ -1,0 +1,16 @@
+Unit III #35 — Insert at Head, Tail and a Position
+
+Problem: Insert nodes at the beginning, at the end and at a given position of a linked list.
+
+Verified run output (JDK 21, ran-clean):
+20 -> 40 -> null
+10 -> 20 -> 40 -> null
+10 -> 20 -> 30 -> 40 -> null
+Position 9 is out of range
+
+
+Book's expected output:
+20 -> 40 -> null
+10 -> 20 -> 40 -> null
+10 -> 20 -> 30 -> 40 -> null
+Position 9 is out of range
