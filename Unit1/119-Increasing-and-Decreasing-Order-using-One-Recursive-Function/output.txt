@@ -1,0 +1,10 @@
+Unit I #119 — Increasing and Decreasing Order using One Recursive Function
+
+Problem: Print 1..N and then N..1 using one recursive function.
+
+Verified run output (JDK 21, ran-clean):
+5 4 3 2 1 1 2 3 4 5
+
+
+Book's expected output:
+5 4 3 2 1 1 2 3 4 5

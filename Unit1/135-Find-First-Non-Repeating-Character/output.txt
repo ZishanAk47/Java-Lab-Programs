@@ -1,0 +1,10 @@
+Unit I #135 — Find First Non-Repeating Character
+
+Problem: Find the first character that appears exactly once.
+
+Verified run output (JDK 21, ran-clean):
+First non-repeating character = w
+
+
+Book's expected output:
+First non-repeating character = w

@@ -1,0 +1,16 @@
+Unit I #121 — The Four Access Levels in One File
+
+Problem: Show what public, protected, default (no keyword) and private members allow from another class in the same package. Concepts: public, protected, default, private
+
+Verified run output (JDK 21, ran-clean):
+public: City Library
+protected: 1200 (same package)
+default: 300 (same package)
+private, via a public method: true
+
+
+Book's expected output:
+public: City Library
+protected: 1200 (same package)
+default: 300 (same package)
+private, via a public method: true

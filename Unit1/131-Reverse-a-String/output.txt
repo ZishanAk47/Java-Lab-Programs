@@ -1,0 +1,12 @@
+Unit I #131 — Reverse a String
+
+Problem: Reverse a string using a loop and using StringBuilder.
+
+Verified run output (JDK 21, ran-clean):
+Using loop: avaJ
+Using StringBuilder: avaJ
+
+
+Book's expected output:
+Using loop: avaJ
+Using StringBuilder: avaJ

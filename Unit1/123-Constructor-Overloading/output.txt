@@ -1,0 +1,14 @@
+Unit I #123 — Constructor Overloading
+
+Problem: Give a class several constructors so objects can be created with different amounts of information. Concepts: constructor overloading, this()
+
+Verified run output (JDK 21, ran-clean):
+Arun | Trainee | Rs 15000.0
+Divya | Testing | Rs 30000.0
+Farah | Development | Rs 65000.0
+
+
+Book's expected output:
+Arun | Trainee | Rs 15000.0
+Divya | Testing | Rs 30000.0
+Farah | Development | Rs 65000.0

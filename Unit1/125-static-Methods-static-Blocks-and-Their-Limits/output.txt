@@ -1,0 +1,18 @@
+Unit I #125 — static Methods, static Blocks and Their Limits
+
+Problem: Show a static block that runs once, a static utility method, and why a static method cannot use instance fields directly. Concepts: static method, static block
+
+Verified run output (JDK 21, ran-clean):
+Before using MathUtil
+MathUtil loaded
+cube(3) = 27
+PI approx = 3.1429
+Through an object: 7
+
+
+Book's expected output:
+Before using MathUtil
+MathUtil loaded
+cube(3) = 27
+PI approx = 3.1429
+Through an object: 7

@@ -1,0 +1,20 @@
+Unit I #130 — Immutability, StringBuilder and StringBuffer
+
+Problem: Show that a String cannot be changed in place, then build text efficiently with StringBuilder. Concepts: immutability, StringBuilder, StringBuffer
+
+Verified run output (JDK 21, ran-clean):
+After concat without assignment: Hello
+After assignment: Hello World
+StringBuilder: >> Java is fun
+Reversed: nuf si avaJ >>
+setCharAt: >> java is fun, length = 14
+StringBuffer: 1,2,3,4,5
+
+
+Book's expected output:
+After concat without assignment: Hello
+After assignment: Hello World
+StringBuilder: >> Java is fun
+Reversed: nuf si avaJ >>
+setCharAt: >> java is fun, length = 14
+StringBuffer: 1,2,3,4,5

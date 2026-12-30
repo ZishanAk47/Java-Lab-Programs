@@ -1,0 +1,12 @@
+Unit I #120 — Encapsulation with private Fields, Getters and Setters
+
+Problem: Make fields private and allow access only through methods that validate the data. Concepts: private, public, getters, setters, encapsulation
+
+Verified run output (JDK 21, ran-clean):
+Rejected invalid marks: 150
+Kiran has 86 marks
+
+
+Book's expected output:
+Rejected invalid marks: 150
+Kiran has 86 marks

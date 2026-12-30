@@ -1,0 +1,16 @@
+Unit I #127 — final Variables, Methods and Classes
+
+Problem: Show a final constant, a final parameter, a final array reference, a final method and a final class. Concepts: final variable, method, class
+
+Verified run output (JDK 21, ran-clean):
+MAX_USERS = 50, RATE = 7.5
+marks[0] = 99
+twice(21) = 42
+Square unit = cm
+
+
+Book's expected output:
+MAX_USERS = 50, RATE = 7.5
+marks[0] = 99
+twice(21) = 42
+Square unit = cm

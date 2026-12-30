@@ -1,0 +1,20 @@
+Unit I #128 — Creating Strings: Literals, new, == and equals()
+
+Problem: Show the string constant pool, the difference between == and equals(), and equalsIgnoreCase(). Concepts: String literal, pool, ==, equals
+
+Verified run output (JDK 21, ran-clean):
+a == b : true
+a == c : false
+a.equals(c) : true
+a.equalsIgnoreCase("JAVA") : true
+a.compareTo("Kotlin") : -1
+From char array: OOP
+
+
+Book's expected output:
+a == b : true
+a == c : false
+a.equals(c) : true
+a.equalsIgnoreCase("JAVA") : true
+a.compareTo("Kotlin") : -1
+From char array: OOP

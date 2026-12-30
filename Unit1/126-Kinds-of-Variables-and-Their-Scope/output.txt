@@ -1,0 +1,16 @@
+Unit I #126 — Kinds of Variables and Their Scope
+
+Problem: Show local, instance and static variables, block scope and a final constant in one program. Concepts: Local, instance, static variables, scope, final
+
+Verified run output (JDK 21, ran-clean):
+Instance values: Asha, Ravi
+Static value (shared): 2
+Total after loop: 530
+Price with GST: 1180.0
+
+
+Book's expected output:
+Instance values: Asha, Ravi
+Static value (shared): 2
+Total after loop: 530
+Price with GST: 1180.0

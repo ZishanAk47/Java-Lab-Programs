@@ -1,0 +1,10 @@
+Unit I #118 — Count Vowels in a String using Recursion
+
+Problem: Count the vowels in a string with a recursive method.
+
+Verified run output (JDK 21, ran-clean):
+Vowels in "Java Programming" = 5
+
+
+Book's expected output:
+Vowels in "Java Programming" = 5

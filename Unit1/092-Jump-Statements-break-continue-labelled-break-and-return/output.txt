@@ -1,0 +1,16 @@
+Unit I #92 — Jump Statements: break, continue, labelled break and return
+
+Problem: Show how break leaves a loop, continue skips one turn, a labelled break leaves two loops, and return leaves a method. Concepts: break, continue, labels, return
+
+Verified run output (JDK 21, ran-clean):
+break at 5: 1 2 3 4 
+continue skips multiples of 3: 1 2 4 5 7 8 10 
+labelled break at r=2, c=2
+First negative: -2
+
+
+Book's expected output:
+break at 5: 1 2 3 4
+continue skips multiples of 3: 1 2 4 5 7 8 10
+labelled break at r=2, c=2
+First negative: -2

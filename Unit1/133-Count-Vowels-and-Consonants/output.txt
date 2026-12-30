@@ -1,0 +1,10 @@
+Unit I #133 — Count Vowels and Consonants
+
+Problem: Count the vowels and consonants in a sentence (ignore spaces, digits and symbols).
+
+Verified run output (JDK 21, ran-clean):
+Vowels = 9, Consonants = 16
+
+
+Book's expected output:
+Vowels = 9, Consonants = 16

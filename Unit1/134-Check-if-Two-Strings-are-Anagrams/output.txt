@@ -1,0 +1,10 @@
+Unit I #134 — Check if Two Strings are Anagrams
+
+Problem: Two strings are anagrams if they contain the same letters in any order (listen / silent).
+
+Verified run output (JDK 21, ran-clean):
+listen and silent are anagrams
+
+
+Book's expected output:
+listen and silent are anagrams

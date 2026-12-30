@@ -1,0 +1,10 @@
+Unit I #94 — Find the Second Largest Element
+
+Problem: Find the second largest distinct value in an array in one pass.
+
+Verified run output (JDK 21, ran-clean):
+Largest = 35, Second largest = 34
+
+
+Book's expected output:
+Largest = 35, Second largest = 34

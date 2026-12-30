@@ -1,0 +1,10 @@
+Unit I #132 — Check if String is Palindrome
+
+Problem: Check whether a string reads the same backwards, ignoring case.
+
+Verified run output (JDK 21, ran-clean):
+Madam is a Palindrome
+
+
+Book's expected output:
+Madam is a Palindrome

@@ -1,0 +1,10 @@
+Unit I #96 — Reverse an Array
+
+Problem: Reverse an array in place using two pointers.
+
+Verified run output (JDK 21, ran-clean):
+Reversed: [6, 5, 4, 3, 2, 1]
+
+
+Book's expected output:
+Reversed: [6, 5, 4, 3, 2, 1]

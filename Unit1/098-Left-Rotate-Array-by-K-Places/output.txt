@@ -1,0 +1,10 @@
+Unit I #98 — Left Rotate Array by K Places
+
+Problem: Rotate an array left by K positions using the reversal method.
+
+Verified run output (JDK 21, ran-clean):
+Rotated: [4, 5, 6, 7, 1, 2, 3]
+
+
+Book's expected output:
+Rotated: [4, 5, 6, 7, 1, 2, 3]

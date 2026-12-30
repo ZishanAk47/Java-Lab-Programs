@@ -1,0 +1,18 @@
+Unit I #122 — Method Overloading
+
+Problem: Write several area() methods with the same name but different parameter lists, and see which one Java chooses. Concepts: method overloading, type promotion
+
+Verified run output (JDK 21, ran-clean):
+Circle r=7: 153.94
+Square 5: 25
+Rectangle 4x6: 24
+Triangle 10, 3: 15.0
+show(long) called with 42
+
+
+Book's expected output:
+Circle r=7: 153.94
+Square 5: 25
+Rectangle 4x6: 24
+Triangle 10, 3: 15.0
+show(long) called with 42

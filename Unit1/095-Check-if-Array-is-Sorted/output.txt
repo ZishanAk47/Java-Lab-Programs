@@ -1,0 +1,10 @@
+Unit I #95 — Check if Array is Sorted
+
+Problem: Check whether an array is sorted in non-decreasing order.
+
+Verified run output (JDK 21, ran-clean):
+Array is sorted
+
+
+Book's expected output:
+Array is sorted

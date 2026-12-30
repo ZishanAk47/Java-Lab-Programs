@@ -1,0 +1,10 @@
+Unit I #93 — Find the Largest Element in an Array
+
+Problem: Find the largest value in an array.
+
+Verified run output (JDK 21, ran-clean):
+Largest element = 95
+
+
+Book's expected output:
+Largest element = 95

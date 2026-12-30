@@ -1,0 +1,12 @@
+Unit I #124 — static Variables: Counting Objects
+
+Problem: Use a static variable shared by all objects to count how many objects were created and give each an ID. Concepts: static variable, class variable
+
+Verified run output (JDK 21, ran-clean):
+IDs: 1001, 1002, 1003
+Tickets created: 3
+
+
+Book's expected output:
+IDs: 1001, 1002, 1003
+Tickets created: 3
