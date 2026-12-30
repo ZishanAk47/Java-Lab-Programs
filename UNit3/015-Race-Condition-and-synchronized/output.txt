@@ -1,0 +1,14 @@
+Unit III #15 — Race Condition and synchronized
+
+Problem: Let two threads update a shared counter; first observe a race condition, then protect the critical section with synchronized.
+
+Verified run output (JDK 21, ran-clean):
+Without synchronized: 152432 (expected 200000)
+With synchronized: 200000 (expected 200000)
+
+
+Book's expected output:
+    Without synchronized: 168307 (expected 200000)
+    With synchronized: 200000 (expected 200000)
+
+Some values in this output change from run to run (or from one operating system to another); the rest of the output is always the same.

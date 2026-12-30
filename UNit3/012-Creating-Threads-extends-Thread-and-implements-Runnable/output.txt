@@ -1,0 +1,25 @@
+Unit III #12 — Creating Threads: extends Thread and implements Runnable
+
+Problem: Implement the same background task once by extending Thread and once by implementing Runnable; start both.
+
+Verified run output (JDK 21, ran-clean):
+Downloader: part 1
+Uploader: part 1
+Downloader: part 2
+Uploader: part 2
+Downloader: part 3
+Uploader: part 3
+Both tasks finished
+
+
+Book's expected output:
+   Downloader: part 1
+   Uploader: part 1
+   Downloader: part 2
+   Uploader: part 2
+   Downloader: part 3
+   Uploader: part 3
+   Both tasks finished
+
+Threads run at the same time, so lines printed by different threads may appear in a different order on your computer or in the online
+compiler. The results (totals, final states) stay the same.

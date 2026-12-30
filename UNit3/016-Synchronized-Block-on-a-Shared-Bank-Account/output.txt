@@ -1,0 +1,10 @@
+Unit III #16 — Synchronized Block on a Shared Bank Account
+
+Problem: Let several threads deposit into and withdraw from one account; protect the balance with a synchronized block so the final balance is always correct. Concepts: synchronized block, shared object, thread safety
+
+Verified run output (JDK 21, ran-clean):
+Final balance = 21000 (expected 21000)
+
+
+Book's expected output:
+Final balance = 21000 (expected 21000)

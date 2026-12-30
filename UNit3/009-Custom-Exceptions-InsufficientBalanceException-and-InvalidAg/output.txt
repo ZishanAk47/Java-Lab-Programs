@@ -1,0 +1,16 @@
+Unit III #9 — Custom Exceptions: InsufficientBalanceException and InvalidAgeException
+
+Problem: Define your own exception classes and throw them when a business rule is broken; handle them in the caller.
+
+Verified run output (JDK 21, ran-clean):
+Withdrawn 2000.0, balance 3000.0
+Cannot withdraw 4000.0 (short by 1000.0)
+Account opened for Asha
+InvalidAgeException: Ravi is 16; minimum age is 18
+
+
+Book's expected output:
+Withdrawn 2000.0, balance 3000.0
+Cannot withdraw 4000.0 (short by 1000.0)
+Account opened for Asha
+InvalidAgeException: Ravi is 16; minimum age is 18

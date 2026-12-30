@@ -1,0 +1,30 @@
+Unit III #10 — try-with-resources and AutoCloseable
+
+Problem: Show that try-with-resources closes every resource automatically, in reverse order, even when an exception occurs. Concepts: try-with-resources, AutoCloseable, automatic resource management
+
+Verified run output (JDK 21, ran-clean):
+open database
+open file
+use database
+use file
+close file
+close database
+---
+open network
+use network
+close network
+caught: connection lost (resource already closed)
+
+
+Book's expected output:
+open database
+open file
+use database
+use file
+close file
+close database
+---
+open network
+use network
+close network
+caught: connection lost (resource already closed)

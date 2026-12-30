@@ -1,0 +1,27 @@
+Unit III #14 — Thread Priorities
+
+Problem: Give worker threads different priorities, display them and observe the execution; explain why priority does not guarantee order.
+
+Verified run output (JDK 21, ran-clean):
+MIN = 1, NORM = 5, MAX = 10
+T1 priority set to 1
+T2 priority set to 5
+T3 priority set to 10
+T2 (priority 5) finished, sum 5999995
+T3 (priority 10) finished, sum 5999995
+T1 (priority 1) finished, sum 5999995
+The finishing order above may change from run to run.
+
+
+Book's expected output:
+   MIN = 1, NORM = 5, MAX = 10
+   T1 priority set to 1
+   T2 priority set to 5
+   T3 priority set to 10
+   T2 (priority 5) finished, sum 5999995
+   T3 (priority 10) finished, sum 5999995
+   T1 (priority 1) finished, sum 5999995
+   The finishing order above may change from run to run.
+
+Threads run at the same time, so lines printed by different threads may appear in a different order on your computer or in the online
+compiler. The results (totals, final states) stay the same.

@@ -1,0 +1,18 @@
+Unit III #11 — Main Thread and the Thread Life Cycle
+
+Problem: Display the main thread's name and priority; create a worker and observe its states NEW, RUNNABLE, TIMED_WAITING and TERMINATED.
+
+Verified run output (JDK 21, ran-clean):
+Main thread: name = main, priority = 5
+After new: NEW
+After start: RUNNABLE
+While asleep: TIMED_WAITING
+After join: TERMINATED
+
+
+Book's expected output:
+Main thread: name = main, priority = 5
+After new: NEW
+After start: RUNNABLE
+While asleep: TIMED_WAITING
+After join: TERMINATED

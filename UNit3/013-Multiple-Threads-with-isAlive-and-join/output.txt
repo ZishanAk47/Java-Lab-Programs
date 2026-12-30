@@ -1,0 +1,28 @@
+Unit III #13 — Multiple Threads with isAlive() and join()
+
+Problem: Start three worker threads, check isAlive(), and use join() so that main waits for all of them.
+
+Verified run output (JDK 21, ran-clean):
+Worker-1 alive? true
+Worker-2 alive? true
+Worker-3 alive? true
+Worker-1 done after 200 ms
+Worker-2 done after 400 ms
+Worker-3 done after 600 ms
+Worker-1 alive after join? false
+Worker-2 alive after join? false
+Worker-3 alive after join? false
+Main thread ends last
+
+
+Book's expected output:
+Worker-1 alive? true
+Worker-2 alive? true
+Worker-3 alive? true
+Worker-1 done after 200 ms
+Worker-2 done after 400 ms
+Worker-3 done after 600 ms
+Worker-1 alive after join? false
+Worker-2 alive after join? false
+Worker-3 alive after join? false
+Main thread ends last

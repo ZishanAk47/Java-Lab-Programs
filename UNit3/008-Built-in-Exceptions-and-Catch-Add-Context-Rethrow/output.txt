@@ -1,0 +1,20 @@
+Unit III #8 — Built-in Exceptions, and Catch-Add-Context-Rethrow
+
+Problem: Safely trigger ArithmeticException, NumberFormatException and ArrayIndexOutOfBoundsException; then catch an exception, add context and rethrow it to the caller.
+
+Verified run output (JDK 21, ran-clean):
+1. ArithmeticException: / by zero
+2. NumberFormatException: For input string: "12a"
+3. ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+Marks: 95
+Rethrown: Bad marks on line 2 of marks.csv
+Original cause: java.lang.NumberFormatException: For input string: "9S"
+
+
+Book's expected output:
+1. ArithmeticException: / by zero
+2. NumberFormatException: For input string: "12a"
+3. ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+Marks: 95
+Rethrown: Bad marks on line 2 of marks.csv
+Original cause: java.lang.NumberFormatException: For input string: "9S"
