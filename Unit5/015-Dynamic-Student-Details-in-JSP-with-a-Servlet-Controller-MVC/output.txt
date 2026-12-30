@@ -1,0 +1,32 @@
+Unit V #15 — Dynamic Student Details in JSP with a Servlet Controller (MVC)
+
+Problem: Display dynamic student details in JSP; document translation/lifecycle and MVC separation.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+   >>> BROWSER: GET /app/student
+   <<< STATUS 200
+   <<< Set-Cookie: JSESSIONID=(random id); Path=/app; HttpOnly
+   <html>
+   <body>
+   <h2>Student Details</h2>
+   <p>Generated on 2026-12-10</p>
+   <table border="1">
+     <tr><th>Roll</th><th>Name</th><th>Branch</th><th>Marks</th></tr>
+
+     <tr><td>101</td><td>Asha</td>
+         <td>CSE</td><td>88</td></tr>
+
+     <tr><td>102</td><td>Ravi</td>
+         <td>IT</td><td>76</td></tr>
+
+   </table>
+   </body>
+   </html>
+
+   >>> SERVER: shutting down Tomcat
+
+Some values in this output change from run to run (or from one operating system to another); the rest of the output is always the same.

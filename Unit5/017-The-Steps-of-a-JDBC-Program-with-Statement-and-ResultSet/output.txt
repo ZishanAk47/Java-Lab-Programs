@@ -1,0 +1,21 @@
+Unit V #17 — The Steps of a JDBC Program with Statement and ResultSet
+
+Problem: Follow the standard JDBC steps: load the driver, connect, create a statement, execute SQL, process the ResultSet and close. Concepts: JDBC steps, Statement, ResultSet
+
+Verified run output (JDK 21, run-failed):
+(no output)
+
+Stderr:
+Exception in thread "main" java.lang.ClassNotFoundException: org.postgresql.Driver
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:423)
+	at java.base/java.lang.Class.forName(Class.java:414)
+	at Main.main(Main.java:6)
+
+Book's expected output:
+2 rows inserted
+U24CS401 | DBMS | 3 credits
+U24IT402 | Java Programming | 3 credits

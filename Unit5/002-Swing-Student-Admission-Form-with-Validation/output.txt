@@ -1,0 +1,36 @@
+Unit V #2 — Swing Student Admission Form with Validation
+
+Problem: Build a student admission form, validate mandatory fields and display the submitted details.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+text field 1; 4) typed "asha.b@liet.edu.in" in text field 2; 5) typed "9876543210" in text field 3; 6) selected "CSE" in list 1; 7) clicked
+"Submit"; 8) captured the window (submitted).
+
+
+
+
+
+
+
+
+
+    Rejected, missing: name; valid e-mail; 10-digit phone; course;
+    Submitted:
+    Name: Asha Begum
+    E-mail: asha.b@liet.edu.in
+    Phone: 9876543210
+    Course: CSE
+
+
+
+
+                                            Window captured during the test run: errors
+
+
+
+
+                                          Window captured during the test run: submitted

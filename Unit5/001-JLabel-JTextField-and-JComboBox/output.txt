@@ -1,0 +1,18 @@
+Unit V #1 — JLabel, JTextField and JComboBox
+
+Problem: Show the three Swing components named in the syllabus: a JLabel with an icon-free styled text, a JTextField that reacts to Enter and a JComboBox that reacts to a selection.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+Development" in list 1; 4) captured the window (swing basics).
+
+    Fathima selected Java
+    Fathima selected Web Development
+
+
+
+
+                                          Window captured during the test run: swing basics

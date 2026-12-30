@@ -1,0 +1,13 @@
+Unit V #20 — JDBC Batch Insert with commit() and rollback()
+
+Problem: Create a JDBC program to batch-insert student records using PreparedStatement and demonstrate commit and rollback.
+
+Verified run output (JDK 21, ran-clean):
+Database error: No suitable driver found for jdbc:postgresql://localhost:5432/college
+
+
+Book's expected output:
+Committed batch of 3 records
+Rows in table: 3
+Batch failed (SQLState 23505), rolled back: no record of this batch is saved
+Rows in table: 3

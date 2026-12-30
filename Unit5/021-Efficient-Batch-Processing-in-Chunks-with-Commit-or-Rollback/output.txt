@@ -1,0 +1,14 @@
+Unit V #21 — Efficient Batch Processing in Chunks with Commit or Rollback
+
+Problem: Use JDBC batch processing to insert multiple student records efficiently and handle commit or rollback when a batch fails.
+
+Verified run output (JDK 21, ran-clean):
+Database error: No suitable driver found for jdbc:postgresql://localhost:5432/college
+
+
+Book's expected output:
+Import of 200 records committed in 4 batches
+Rows: 200
+Batch 3 failed: ERROR: new row for relation "student_import" violates check constraint "student_import_marks
+Whole import rolled back
+Rows: 0

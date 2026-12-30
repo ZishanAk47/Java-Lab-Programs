@@ -1,0 +1,38 @@
+Unit V #9 — Servlet: Form Data with GET and POST
+
+Problem: Submit form data with GET and POST; read parameters and generate an HTML response.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+browser opened GET /app/register?name=Asha; 4) browser submitted a form: POST /app/register with name=Asha&course=CSE; 5)
+browser submitted a form: POST /app/register with name=&course=IT.
+
+
+
+
+
+
+
+
+
+    >>> BROWSER: GET /app/register
+    <<< STATUS 200
+    <h3>GET form</h3><form method='get' action='register'>Name <input name='name'> <input type='submit'></form>
+    <h3>POST form</h3><form method='post' action='register'>Name <input name='name'> Course <input name='course'
+
+    >>> BROWSER: GET /app/register?name=Asha
+    <<< STATUS 200
+    <p>GET: hello Asha. The data was visible in the URL: name=Asha</p>
+
+    >>> BROWSER: POST /app/register (form data: name=Asha&course=CSE)
+    <<< STATUS 200
+    <p>POST: registered Asha for CSE. The data was sent in the request body.</p>
+
+    >>> BROWSER: POST /app/register (form data: name=&course=IT)
+    <<< STATUS 200
+    <p>POST: name is required</p>
+
+    >>> SERVER: shutting down Tomcat

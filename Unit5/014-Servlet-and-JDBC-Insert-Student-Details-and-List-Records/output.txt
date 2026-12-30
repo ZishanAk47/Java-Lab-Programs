@@ -1,0 +1,64 @@
+Unit V #14 — Servlet and JDBC: Insert Student Details and List Records
+
+Problem: Create a form to insert student details and a page to list database records.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+/app/students with roll=101&name=Asha&branch=CSE; 3) browser submitted a form: POST /app/students with
+roll=102&name=Ravi&branch=IT; 4) browser submitted a form: POST /app/students with roll=101&name=Copy&branch=CSE; 5)
+browser submitted a form: POST /app/students with roll=abc&name=X&branch=IT.
+
+
+
+
+
+
+
+
+
+   >>> BROWSER: POST /app/students (form data: roll=101&name=Asha&branch=CSE)
+   <<< STATUS 302, Location: students?msg=Saved+Asha
+
+   >>> BROWSER (follows the redirect): GET /app/students?msg=Saved+Asha
+   <<< STATUS 200
+   <p><b>Saved Asha</b></p>
+   <form method='post'>Roll <input name='roll'> Name <input name='name'> Branch <input name='branch'> <input ty
+   <table border='1'><tr><th>Roll</th><th>Name</th><th>Branch</th></tr>
+   <tr><td>101</td><td>Asha</td><td>CSE</td></tr>
+   </table>
+
+   >>> BROWSER: POST /app/students (form data: roll=102&name=Ravi&branch=IT)
+   <<< STATUS 302, Location: students?msg=Saved+Ravi
+
+   >>> BROWSER (follows the redirect): GET /app/students?msg=Saved+Ravi
+   <<< STATUS 200
+   <p><b>Saved Ravi</b></p>
+   <form method='post'>Roll <input name='roll'> Name <input name='name'> Branch <input name='branch'> <input ty
+   <table border='1'><tr><th>Roll</th><th>Name</th><th>Branch</th></tr>
+   <tr><td>101</td><td>Asha</td><td>CSE</td></tr>
+   <tr><td>102</td><td>Ravi</td><td>IT</td></tr>
+   </table>
+
+   >>> BROWSER: POST /app/students (form data: roll=101&name=Copy&branch=CSE)
+   <<< STATUS 302, Location: students?msg=Error%3A+roll+number+already+exists+or+invalid+data
+
+   >>> BROWSER (follows the redirect): GET /app/students?msg=Error%3A+roll+number+already+exists+or+invalid+dat
+   <<< STATUS 200
+   <p><b>Error: roll number already exists or invalid data</b></p>
+   <form method='post'>Roll <input name='roll'> Name <input name='name'> Branch <input name='branch'> <input ty
+   <table border='1'><tr><th>Roll</th><th>Name</th><th>Branch</th></tr>
+   <tr><td>101</td><td>Asha</td><td>CSE</td></tr>
+   <tr><td>102</td><td>Ravi</td><td>IT</td></tr>
+   </table>
+
+   >>> BROWSER: POST /app/students (form data: roll=abc&name=X&branch=IT)
+   <<< STATUS 302, Location: students?msg=Roll+must+be+a+number
+
+   >>> BROWSER (follows the redirect): GET /app/students?msg=Roll+must+be+a+number
+   <<< STATUS 200
+   <p><b>Roll must be a number</b></p>
+   <form method='post'>Roll <input name='roll'> Name <input name='name'> Branch <input name='branch'> <input ty
+   <table border='1'><tr><th>Roll</th><th>Name</th><th>Branch</th></tr>

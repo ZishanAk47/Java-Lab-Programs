@@ -1,0 +1,38 @@
+Unit V #16 — JSP Directives: page, include and taglib
+
+Problem: Create a JSP page using page, include and taglib directives and display dynamic values.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+   >>> BROWSER: GET /app/directives.jsp
+   <<< STATUS 200
+   <<< Set-Cookie: JSESSIONID=(random id); Path=/app; HttpOnly
+   <html>
+   <body>
+   <h2>Java Programming - JSP Directives Demo</h2>
+   <hr>
+
+
+
+   <p>Today: 2026-12-10, server time: 14:16:18</p>
+   <p>Your browser: Java-http-client/21.0.12.1</p>
+   <ul>
+
+        <li>1. Java (this course)</li>
+
+        <li>2. DBMS </li>
+
+        <li>3. Operating Systems </li>
+
+   </ul>
+   <hr>
+   <p>Course U24IT402</p>
+   </body>
+   </html>
+
+   >>> SERVER: shutting down Tomcat
+
+Some values in this output change from run to run (or from one operating system to another); the rest of the output is always the same.

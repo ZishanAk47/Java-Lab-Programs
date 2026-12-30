@@ -1,0 +1,30 @@
+Unit V #7 — A First Servlet: HttpServlet and doGet
+
+Problem: Write the smallest useful servlet: it reads the request and builds an HTML page. Concepts: HttpServlet, doGet, request, response
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+browser opened GET /app/hello?user=Asha.
+
+   >>> BROWSER: GET /app/hello
+   <<< STATUS 200
+   <html><body>
+   <h2>Hello, guest!</h2>
+   <p>Method: GET, URI: /app/hello</p>
+   <p>Sent by a client with User-Agent: Java-http-client/21.0.12.1</p>
+   </body></html>
+
+   >>> BROWSER: GET /app/hello?user=Asha
+   <<< STATUS 200
+   <html><body>
+   <h2>Hello, Asha!</h2>
+   <p>Method: GET, URI: /app/hello</p>
+   <p>Sent by a client with User-Agent: Java-http-client/21.0.12.1</p>
+   </body></html>
+
+   >>> SERVER: shutting down Tomcat
+
+Some values in this output change from run to run (or from one operating system to another); the rest of the output is always the same.

@@ -1,0 +1,21 @@
+Unit V #5 — Student Records in a JTable with Row Selection and Refresh
+
+Problem: Display student records in a JTable and support row selection and refresh.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+table row 4; 5) captured the window (table).
+
+    Table refreshed: 3 rows
+    Selected: Ravi (roll 102, marks 76)
+    Record added to the store; table rows still 3
+    Table refreshed: 4 rows
+    Selected: Kiran (roll 104, marks 81)
+
+
+
+
+                                            Window captured during the test run: table

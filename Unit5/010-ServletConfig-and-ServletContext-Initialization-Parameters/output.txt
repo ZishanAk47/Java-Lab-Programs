@@ -1,0 +1,36 @@
+Unit V #10 — ServletConfig and ServletContext Initialization Parameters
+
+Problem: Use ServletConfig and ServletContext to read servlet-specific and application-wide initialization parameters.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+(web.xml); 3) set the context parameter academicYear=2025-26 (web.xml); 4) browser opened GET /app/config; 5) browser opened
+GET /app/config.
+
+
+
+
+
+
+
+
+    >>> BROWSER: GET /app/config
+    <<< STATUS 200
+    <h3>ServletConfig (servlet ConfigServlet)</h3>
+    <p>adminEmail = admin@college.example, pageSize = 20</p>
+    <h3>ServletContext (application)</h3>
+    <p>college = LIET, academicYear = 2025-26</p>
+    <p>visits stored in the context: 1</p>
+
+    >>> BROWSER: GET /app/config
+    <<< STATUS 200
+    <h3>ServletConfig (servlet ConfigServlet)</h3>
+    <p>adminEmail = admin@college.example, pageSize = 20</p>
+    <h3>ServletContext (application)</h3>
+    <p>college = LIET, academicYear = 2025-26</p>
+    <p>visits stored in the context: 2</p>
+
+    >>> SERVER: shutting down Tomcat

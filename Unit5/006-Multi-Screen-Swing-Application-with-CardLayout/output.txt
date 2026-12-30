@@ -1,0 +1,34 @@
+Unit V #6 — Multi-Screen Swing Application with CardLayout
+
+Problem: Create a multi-screen Swing application using CardLayout for login, registration and dashboard panels.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+"fathima" in text field 3; 4) typed "java123" in text field 4; 5) clicked "Register"; 6) typed "fathima" in text field 1; 7) typed "wrong" in
+text field 2; 8) clicked "Login"; 9) typed "java123" in text field 2; 10) clicked "Login"; 11) captured the window (dashboard); 12) clicked
+"Logout".
+
+   Screen: register
+   Registered user fathima
+   Screen: login
+   Login failed for fathima
+   Screen: dashboard
+   Screen: login
+
+
+
+
+                                           Window captured during the test run: register screen
+
+
+
+
+
+
+
+
+
+                                          Window captured during the test run: dashboard

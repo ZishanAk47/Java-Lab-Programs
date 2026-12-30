@@ -1,0 +1,37 @@
+Unit V #8 — Servlet Life Cycle: init(), service() and destroy()
+
+Problem: Write a servlet that demonstrates init(), service() and destroy() and logs each life-cycle event.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+browser opened GET /app/life; 4) browser submitted a form: POST /app/life with x=1.
+
+
+
+
+
+
+
+
+
+     [log] init(): servlet object created and initialised (once)
+     [log] service(): request 1 (GET)
+     >>> BROWSER: GET /app/life
+     <<< STATUS 200
+     <p>Hello from doGet. This servlet has served 1 request(s).</p>
+
+     [log] service(): request 2 (GET)
+     >>> BROWSER: GET /app/life
+     <<< STATUS 200
+     <p>Hello from doGet. This servlet has served 2 request(s).</p>
+
+     [log] service(): request 3 (POST)
+     >>> BROWSER: POST /app/life (form data: x=1)
+     <<< STATUS 405
+     (Tomcat error page) HTTP Status 405 – Method Not Allowed: HTTP method POST is not supported by this URL
+
+     >>> SERVER: shutting down Tomcat
+     [log] destroy(): servlet removed after 3 requests (once)

@@ -1,0 +1,23 @@
+Unit V #19 — JDBC CRUD with PreparedStatement and a Transaction
+
+Problem: Implement insert, select, update and delete using PreparedStatement and transactions.
+
+Verified run output (JDK 21, ran-clean):
+Database error: No suitable driver found for jdbc:postgresql://localhost:5432/college
+
+
+Book's expected output:
+After INSERT:
+ 1 Asha 78
+ 2 Ravi 65
+ 3 Meera 90
+UPDATE changed 1 row
+DELETE removed 1 row
+After UPDATE and DELETE:
+ 1 Asha 78
+ 2 Ravi 70
+Transaction committed: 5 marks moved from 1 to 2
+Transaction rolled back: roll 99 not found
+Final table:
+ 1 Asha 73
+ 2 Ravi 75

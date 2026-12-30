@@ -1,0 +1,46 @@
+Unit V #12 — HttpSession: Login State, User Details and Logout
+
+Problem: Use HttpSession to maintain login state, show user details and implement logout.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+deployed LogoutServlet in Tomcat; 4) browser opened GET /app/profile; 5) browser submitted a form: POST /app/login with
+user=fathima&password=wrong; 6) browser submitted a form: POST /app/login with user=fathima&password=java123; 7) browser
+opened GET /app/profile; 8) browser opened GET /app/logout; 9) browser opened GET /app/profile.
+
+
+
+
+
+
+
+
+    >>> BROWSER: GET /app/profile
+    <<< STATUS 200
+    <p>Please log in first</p>
+
+    >>> BROWSER: POST /app/login (form data: user=fathima&password=wrong)
+    <<< STATUS 200
+    <p>Invalid user name or password</p>
+
+    >>> BROWSER: POST /app/login (form data: user=fathima&password=java123)
+    <<< STATUS 200
+    <<< Set-Cookie: JSESSIONID=(random id); Path=/app; HttpOnly
+    <p>Login successful. <a href='profile'>Go to profile</a></p>
+
+    >>> BROWSER: GET /app/profile
+    <<< STATUS 200
+    <p>User: fathima, role: student, session timeout: 900 s</p>
+
+    >>> BROWSER: GET /app/logout
+    <<< STATUS 200
+    <p>You have been logged out</p>
+
+    >>> BROWSER: GET /app/profile
+    <<< STATUS 200
+    <p>Please log in first</p>
+
+    >>> SERVER: shutting down Tomcat

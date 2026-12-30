@@ -1,0 +1,17 @@
+Unit V #18 — JDBC Driver, DriverManager Connection and DatabaseMetaData
+
+Problem: Load/use a JDBC driver, connect with DriverManager and display DatabaseMetaData.
+
+Verified run output (JDK 21, ran-clean):
+Driver jar not on the classpath
+
+
+Book's expected output:
+Database : PostgreSQL 16
+Driver : PostgreSQL JDBC Driver 42.7.7
+JDBC version : 4.2
+URL : jdbc:postgresql://localhost:5432/college
+User : postgres
+Transactions supported : true
+Batch updates supported: true
+Tables in schema public containing 'meta': meta_demo

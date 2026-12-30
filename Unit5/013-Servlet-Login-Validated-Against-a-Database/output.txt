@@ -1,0 +1,30 @@
+Unit V #13 — Servlet Login Validated Against a Database
+
+Problem: Validate credentials against a database using PreparedStatement; show success/failure responses.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+/app/dblogin with user=fathima&password=java123; 3) browser submitted a form: POST /app/dblogin with
+user=fathima&password=java; 4) browser submitted a form: POST /app/dblogin with
+user=%27+OR+%271%27%3D%271&password=x; 5) browser submitted a form: POST /app/dblogin with user=&password=.
+
+    >>> BROWSER: POST /app/dblogin (form data: user=fathima&password=java123)
+    <<< STATUS 200
+    <p>Success: welcome, fathima</p>
+
+    >>> BROWSER: POST /app/dblogin (form data: user=fathima&password=java)
+    <<< STATUS 200
+    <p>Failure: invalid user name or password</p>
+
+    >>> BROWSER: POST /app/dblogin (form data: user=%27+OR+%271%27%3D%271&password=x)
+    <<< STATUS 200
+    <p>Failure: invalid user name or password</p>
+
+    >>> BROWSER: POST /app/dblogin (form data: user=&password=)
+    <<< STATUS 200
+    <p>Failure: user name and password are required</p>
+
+    >>> SERVER: shutting down Tomcat

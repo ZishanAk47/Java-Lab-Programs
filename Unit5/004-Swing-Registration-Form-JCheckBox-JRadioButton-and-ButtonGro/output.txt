@@ -1,0 +1,20 @@
+Unit V #4 — Swing Registration Form: JCheckBox, JRadioButton and ButtonGroup
+
+Problem: Build a Swing registration form using JCheckBox, JRadioButton and ButtonGroup; validate user selections.
+
+Verified run output (JDK 21, not-runnable):
+(no output)
+
+
+Book's expected output:
+5) clicked "Python"; 6) clicked "Register"; 7) clicked "I accept the terms"; 8) clicked "Register"; 9) captured the window (registered).
+
+    Error: select a gender
+    Error: select at least one language
+    Error: accept the terms
+    Registered: Female, languages [Java, Python]
+
+
+
+
+                                            Window captured during the test run: registered
