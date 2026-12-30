@@ -1,0 +1,12 @@
+Unit I #10 — Area of a Circle
+
+Problem: Find the area of a circle when its radius is known. Area = PI x r x r.
+
+Verified run output (JDK 21, ran-clean):
+Radius = 7.0
+Area = 153.94
+
+
+Book's expected output:
+Radius = 7.0
+Area = 153.94

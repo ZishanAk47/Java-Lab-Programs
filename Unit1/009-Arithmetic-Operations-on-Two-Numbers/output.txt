@@ -1,0 +1,18 @@
+Unit I #9 — Arithmetic Operations on Two Numbers
+
+Problem: Take two whole numbers and display their sum, difference, product, quotient and remainder.
+
+Verified run output (JDK 21, ran-clean):
+a + b = 26
+a - b = 14
+a * b = 120
+a / b = 3
+a % b = 2
+
+
+Book's expected output:
+a + b = 26
+a - b = 14
+a * b = 120
+a / b = 3
+a % b = 2

@@ -1,0 +1,16 @@
+Unit I #7 — Two-Dimensional Array: Matrix and Row/Column Sums
+
+Problem: Store a 3 x 3 matrix, print it as a grid and find each row sum and column sum. Concepts: 2D arrays, nested loops
+
+Verified run output (JDK 21, ran-clean):
+1 2 3 | row sum = 6
+4 5 6 | row sum = 15
+7 8 9 | row sum = 24
+col0 = 12 col1 = 15 col2 = 18
+
+
+Book's expected output:
+1 2 3 | row sum = 6
+4 5 6 | row sum = 15
+7 8 9 | row sum = 24
+col0 = 12 col1 = 15 col2 = 18

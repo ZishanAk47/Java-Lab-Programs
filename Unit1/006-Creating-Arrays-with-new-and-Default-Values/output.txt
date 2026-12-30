@@ -1,0 +1,18 @@
+Unit I #6 — Creating Arrays with new and Default Values
+
+Problem: Create arrays with new, show the default values, fill them in a loop and copy an array. Concepts: new, default values, reference copy, Arrays.copyOf
+
+Verified run output (JDK 21, ran-clean):
+[0, 0, 0, 0, 0] [0.0, 0.0, 0.0]
+[false, false] [null, null]
+Squares: [1, 4, 9, 16, 25]
+After alias[0] = 100:
+squares[0] = 100, copy[0] = 1
+
+
+Book's expected output:
+[0, 0, 0, 0, 0] [0.0, 0.0, 0.0]
+[false, false] [null, null]
+Squares: [1, 4, 9, 16, 25]
+After alias[0] = 100:
+squares[0] = 100, copy[0] = 1

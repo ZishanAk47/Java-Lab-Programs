@@ -1,0 +1,28 @@
+Unit I #15 — Bitwise and Shift Operators
+
+Problem: Apply &, |, ^, ~, <<, >> and >>> to two numbers and print the binary forms. Concepts: Bitwise AND, OR, XOR, NOT, shifts
+
+Verified run output (JDK 21, ran-clean):
+a = 1100
+b = 1010
+a & b = 8 (1000)
+a | b = 14 (1110)
+a ^ b = 6 (110)
+~a = -13
+a << 2 = 48 (multiply by 4)
+a >> 2 = 3 (divide by 4)
+-16 >> 2 = -4, -16 >>> 28 = 15
+12 is even? true
+
+
+Book's expected output:
+a = 1100
+b = 1010
+a & b = 8 (1000)
+a | b = 14 (1110)
+a ^ b = 6 (110)
+~a = -13
+a << 2 = 48 (multiply by 4)
+a >> 2 = 3 (divide by 4)
+-16 >> 2 = -4, -16 >>> 28 = 15
+12 is even? true

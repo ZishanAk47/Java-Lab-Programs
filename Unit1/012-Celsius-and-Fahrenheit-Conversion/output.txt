@@ -1,0 +1,12 @@
+Unit I #12 — Celsius and Fahrenheit Conversion
+
+Problem: Convert a temperature from Celsius to Fahrenheit and back.
+
+Verified run output (JDK 21, ran-clean):
+37.0 C = 98.6 F
+98.6 F = 37.0 C
+
+
+Book's expected output:
+37.0 C = 98.6 F
+98.6 F = 37.0 C

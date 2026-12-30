@@ -1,0 +1,24 @@
+Unit I #14 — Logical Operators and Short-Circuit Evaluation
+
+Problem: Show that && and || stop evaluating as soon as the answer is known, and use the ternary operator. Concepts: &&, ||, !, short-circuit, ternary
+
+Verified run output (JDK 21, ran-clean):
+false && ... :
+-> evaluating A
+result = false
+true || ... :
+-> evaluating A
+result = true
+Division skipped safely
+Ternary: Pass
+
+
+Book's expected output:
+false && ... :
+-> evaluating A
+result = false
+true || ... :
+-> evaluating A
+result = true
+Division skipped safely
+Ternary: Pass

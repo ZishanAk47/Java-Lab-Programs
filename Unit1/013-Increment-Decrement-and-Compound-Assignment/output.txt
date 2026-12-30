@@ -1,0 +1,22 @@
+Unit I #13 — Increment, Decrement and Compound Assignment
+
+Problem: Show the difference between prefix and postfix ++/-- and the compound assignment operators. Concepts: ++, --, compound assignment
+
+Verified run output (JDK 21, ran-clean):
+After a = ++x: a = 6, x = 6
+After b = y++: b = 5, y = 6
+z += 5 -> 15
+z -= 3 -> 12
+z *= 2 -> 24
+z /= 4 -> 6
+z %= 4 -> 2
+
+
+Book's expected output:
+After a = ++x: a = 6, x = 6
+After b = y++: b = 5, y = 6
+z += 5 -> 15
+z -= 3 -> 12
+z *= 2 -> 24
+z /= 4 -> 6
+z %= 4 -> 2

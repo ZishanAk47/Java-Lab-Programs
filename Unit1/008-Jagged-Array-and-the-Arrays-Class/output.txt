@@ -1,0 +1,20 @@
+Unit I #8 — Jagged Array and the Arrays Class
+
+Problem: Create a jagged array (rows of different lengths) and use Arrays.sort, Arrays.fill and Arrays.binarySearch. Concepts: Jagged arrays, java.util.Arrays
+
+Verified run output (JDK 21, ran-clean):
+[1]
+[2, 2]
+[3, 3, 3]
+[4, 4, 4, 4]
+Sorted: [3, 7, 19, 25, 42]
+Index of 19: 2
+
+
+Book's expected output:
+[1]
+[2, 2]
+[3, 3, 3]
+[4, 4, 4, 4]
+Sorted: [3, 7, 19, 25, 42]
+Index of 19: 2

@@ -1,0 +1,24 @@
+Unit I #5 — One-Dimensional Array: Create, Traverse, Sum and Average
+
+Problem: Store marks of five students in an array, print them with both loop styles and find total and average. Concepts: Array declaration, length, indexing, for-each
+
+Verified run output (JDK 21, ran-clean):
+Number of students: 5
+marks[0] = 78
+marks[1] = 91
+marks[2] = 66
+marks[3] = 85
+marks[4] = 70
+Total = 390
+Average = 78.00
+
+
+Book's expected output:
+Number of students: 5
+marks[0] = 78
+marks[1] = 91
+marks[2] = 66
+marks[3] = 85
+marks[4] = 70
+Total = 390
+Average = 78.00
